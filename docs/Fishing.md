@@ -1,0 +1,48 @@
+# Câu cá từ bờ biển đến hồ dung nham
+
+[Bản đồ các bến](Exploration.md) · [Đem cá về bếp](Cooking.md) · [Bảng phím](Controls.md)
+
+Ở Đảo Dừa, tìm **rương cạnh Serika** tại bến cờ đỏ phía đông. Nếu chưa có cần, chọn nhận dụng cụ miễn phí. Nhấn **R** để cầm hoặc cất cần. Ở chuyến ghé **Đá Lửa**, ô **1** cũng có sẵn cần trong thiết lập ban đầu.
+
+## Quăng câu lần đầu
+
+![Chờ cá đớp phao ngoài bến](../media/fishing/bien.webp)
+
+1. Đứng gần mép nước, rê chuột ra vùng nước trống. Nếu thấy dấu chéo, đọc lời nhắc bên cạnh và đổi điểm ngắm. Thử điểm gần bờ trước.
+2. Giữ **chuột trái** để lấy đà. Khi thanh lực qua vạch và hiện **Thả để ném**, thả nút. Điểm càng xa, bạn càng phải giữ lâu.
+3. Quan sát phao. Bóng cá bơi lại là lúc chờ. Khi phao giật và hiện **Cá cắn!**, bấm trái để giật cần.
+4. Đưa **ô xanh** theo dấu cá. Giữ trái để ô trượt sang phải, thả để trượt sang trái. Xen kẽ các nhịp giữ và thả ngắn để duy trì vị trí cho đến khi thanh kéo đầy.
+
+Nếu dấu cá lượn gần mép, nhả hoặc thu một nhịp ngắn để ô xanh không tì mãi vào cuối thanh. Khi hiện **Sắp bứt tốc**, nhìn mũi tên để chuẩn bị đổi hướng.
+
+**Muốn câu ngoài khơi?** Thả phím lái và đợi tàu chậm lại. Dùng **V** chuyển tới **Trên boong**, rồi **R** cầm cần. Cất cần và đổi về **Cầm lái** khi muốn đi tiếp.
+
+## Khi cá đã lên bờ
+
+| Mục đích | Cách làm |
+| --- | --- |
+| Xem kỷ lục | Nhấn **0** để mở sổ cá. Xem lại loài đã gặp, cân nặng, chiều dài và các biến thể màu. |
+| Cầm cá khoe | Mở **I**, chọn cá trong túi Bố rồi bấm **Khoe cá**. Cá lớn có thể đã nằm trên tay Bố. |
+| Giữ cá làm kỷ niệm | Chọn **Giữ lại** để tránh bán, nấu hoặc giao nhầm. Dùng **Bỏ giữ** khi muốn dùng con cá ấy. |
+| Đổi vé tàu khách | Gặp Serika, chọn **Đổi cá đầu tiên** và chọn một cá thường đủ điều kiện. Bạn có thể dùng cá từ túi Bố hoặc giỏ bếp. |
+| Làm bữa tối | Chọn **Nướng cá** khi gần bếp hoặc **Gửi giỏ bếp** ở Đảo Dừa để dùng cá phù hợp cho món gia đình. |
+
+Nếu thấy **Chờ nhận**, hãy xếp chỗ cho cá trước lượt quăng tiếp theo. Đọc các lựa chọn trong bảng để biết chỗ nào còn nhận được cá. Khi muốn giữ con vừa câu, kiểm tra kỹ trước khi chọn bán hoặc thả.
+
+Sổ cá có **80 loài**. Hãy thử đổi bến, câu lúc trời tối rồi quay lại khi trời nắng. Một số màu cá chỉ xuất hiện vào thời điểm nhất định.
+
+## Lên vành núi Đá Lửa
+
+![Câu ngay trên miệng Đá Lửa](../media/fishing/ho.webp)
+
+Chọn thẻ **3** để thử riêng hoặc tự lái bè về phía tây từ Đảo Dừa. Từ bến Đá Lửa, gặp Mica ở lều phía trên. Đi qua quầy Hồng tới thang đá, băng qua cầu trên thác dung nham rồi rẽ lên vành hồ. Có thể ghim từng điểm qua **G → Dạo đảo**.
+
+- **Nhiệt dây.** Khi vòng nhiệt đỏ, thả chuột một nhịp để dây nguội rồi tiếp tục kéo. Ghé **Suối Mây** ngâm chân để dây nguội nhanh hơn.
+- **Phun trào.** Bước khỏi vùng đá sắp rơi, chờ đá chạm đất rồi ném đón đầu xoáy vàng. Chuẩn bị cho ba nhịp kéo liên tiếp. Nếu lỡ một đợt, bạn có thể thử ở vòng sau.
+- **Khi hồ nguội.** Tìm opal và thử câu sau mưa tro. Một vòng kéo dài 144 giây chơi.
+- **Mồi sen.** Gặp Mica và nhấn **E** lần thứ hai để mở xưởng. Một sen, một gỗ hắc diện và một opal đổi được ba lượt mồi. Với mỗi lượt câu thường trên hồ, mồi giúp chọn con hiếm hơn trong hai con.
+- **Dây cách nhiệt.** Mang một bông tro và một tre tinh thể tới trạm ở **Rừng Lưu Ly** để bện dây.
+
+Trước khi lưu bằng **F6**, hãy thu dây, xử lý cá đang chờ và đóng bảng đang mở.
+
+[Thử bếp Đá Lửa](Cooking.md) · [Đi thuyền và cập bến](Exploration.md) · [Câu hỏi thường gặp](FAQ.md)

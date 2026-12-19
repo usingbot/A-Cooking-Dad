@@ -1,0 +1,79 @@
+# Câu hỏi thường gặp
+
+[Bắt đầu chơi](Getting-Started.md) · [Bảng phím](Controls.md) · [Hải đồ và các bến](Exploration.md)
+
+## Mở game và lưu hành trình
+
+### Tôi mở tệp nào trên Windows?
+
+Giải nén toàn bộ ZIP trước, sau đó mở **A Cooking Dad.exe**. Giữ các tệp đi kèm trong cùng thư mục và giữ nguyên tên. Bạn có thể chơi ngay từ thư mục vừa giải nén.
+
+### Tôi đã chơi ở Đảo Dừa. Vì sao sang Đá Lửa lại thấy túi khác?
+
+Ba thẻ đầu game giữ hành trình riêng. Thẻ **1** dành cho hành trình chính. Thẻ **2** và **3** cho phép ghé thẳng Vịnh Chuối Cong và Đá Lửa, tự mở lại mốc riêng khi có. Muốn mang theo đồ đã kiếm ở Đảo Dừa, hãy trở lại thẻ **1**, mở **G** và lái bè tới bến cần ghé.
+
+### Làm sao lưu và mở lại đúng mốc?
+
+Rời hoạt động, thu dây câu nếu cần, đóng bảng và bấm **F6**. Đợi thông báo lưu. Game dùng hai mốc luân phiên trong mỗi hành trình. Muốn mở lại, chọn đúng thẻ rồi nhấn **F9**, dùng phím mũi tên chọn mốc và nhấn **F9** lần nữa. Tiến độ chưa lưu sẽ mất khi nạp. Nhấn **Esc** nếu muốn giữ chuyến đang chơi.
+
+Nếu thấy câu hỏi **Lưu ván mới?**, hãy đọc số mốc được giữ và mốc sẽ bị thay. Chọn **Quay lại** để giữ cả hai mốc hiện có.
+
+### Tôi nên làm gì trước khi đổi phiên bản?
+
+Thoát game. Nhấn **Windows + R**, nhập `%APPDATA%\A Cooking Dad` và nhấn **Enter**. Sao chép cả thư mục lưu sang một nơi riêng rồi giải nén bản mới vào thư mục chơi mới. Thẻ 1 có thể đọc mốc chính cũ, thẻ 2 có thể đọc mốc Vịnh cũ. Kiểm tra đúng mốc và đồ trong túi trước khi lưu tiếp.
+
+## Đi lại và tìm đường
+
+### Tôi lỡ bấm Bỏ qua. Có phải chơi lại từ đầu?
+
+Chọn **F3 → Xem lại hướng dẫn**. **Bỏ qua** chỉ ẩn bài học. Bạn vẫn có thể nhặt dừa, làm nước dừa và tới bến gặp Serika.
+
+### Vì sao tôi chưa nhận được bè?
+
+Hãy làm xong một món và nhận thành phẩm. Cách ngắn nhất là bổ dừa ở thớt cạnh nồi đỏ. Nếu Bố đang bưng đĩa ở bếp nhà, hãy dùng bữa trước. Đi sang phải đến bến cờ đỏ, nhấn **E** cạnh Serika và chọn **Nhận bè và ra khơi**. Việc đổi cá lấy vé dành cho tuyến tàu khách.
+
+### Đã đánh dấu đảo nhưng bè đứng yên hoặc không cập bờ được?
+
+Dùng **V** trở về vị trí **Cầm lái**. Ghim trên hải đồ chỉ hướng đi. Xoay mũi bằng **A** và **D**, giữ **W** để tiến. Khi gần bờ, phanh bằng **S**, thả ra và nhấn **E** khi thấy lời nhắc. Nếu muốn thả giỏ biển, ra vùng nước sâu, chờ tàu dừng hẳn rồi nhấn **J**.
+
+### Tìm rong, vỏ ốc, quả trăng và trà ở đâu?
+
+Ghé **Đảo Cá Hề** tìm rong và vỏ ốc, **Đảo Ong Mật** tìm quả trăng, **Đảo Củ Cải** tìm trà và khoai tây. Lên bờ rồi mở **G → Dạo đảo** để tìm điểm cần đến. Xem [danh sách 16 bến](Exploration.md).
+
+## Đồ trong túi và các hoạt động
+
+### Tại sao bếp báo thiếu đồ dù tôi đã có nguyên liệu?
+
+Mở **I** và xem đồ đang ở túi Bố, kho hay giỏ bếp. Công thức món đảo lấy nguyên liệu từ túi Bố. Với món gia đình, xem **Kho và giỏ bếp**. Nếu đã đánh dấu **Giữ lại**, nguyên liệu đó sẽ được để dành. Hãy chọn phần khác hoặc **Bỏ giữ** trên đúng phần bạn muốn dùng. Chừa chỗ để nhận món mới.
+
+[Chọn bếp và xem công thức](Cooking.md)
+
+### Vì sao phao chưa bay hoặc bảng xếp chỗ lại hiện ra?
+
+Trỏ vào vùng nước trống, giữ trái đến khi hiện **Thả để ném** rồi thả. Nếu đang có cá chờ nhận, hãy xếp chỗ cho con đó trước. Muốn rảnh tay mở bếp, cất cần bằng **R**.
+
+[Cách quăng câu và kéo cá](Fishing.md)
+
+### Tại sao cây chưa đến vụ?
+
+Luống khô sẽ ngừng lớn cho tới khi được tưới. Kiểm tra giếng, nước trong túi và xô đang cầm. Nếu đã chín mà chưa thu được, hãy dọn bớt túi Bố. Đến gần rương hoặc tàu để chuyển đồ.
+
+[Tưới và thu hoạch](Farming.md)
+
+### Tôi bấm chuột mà bò hoặc bạn thú không nhận lần vuốt?
+
+Thả nút chuột rồi rê qua đầu và đổi chiều. Một lần bấm nhanh là động tác cù. Với bạn thú, nhấn **U** và chọn **Xoa đầu** trước khi rê. Với bò ở Đảo Sữa, hãy cho ăn cỏ khô trước.
+
+[Cách làm quen với bảy bạn thú](Pets.md)
+
+## Tùy chỉnh và báo lỗi
+
+![Bố ngồi ngắm biển từ quán cà phê](../media/screenshots/bien-xanh.webp)
+
+### Tôi muốn đổi phím, tăng cỡ chữ hoặc xem hiệu năng
+
+Mở **F3** để tìm **Đổi phím**, **Cỡ chữ trong bảng** và các tùy chọn âm thanh. Trong **Hiệu năng**, bật hoặc tắt **Hiện số liệu**. Nếu thấy **N/A**, đọc lý do trên bảng và kiểm tra xem `ACD-Metrics.exe` còn ở cạnh tệp mở game hay không.
+
+### Tôi cần ghi lại gì khi gặp lỗi?
+
+Ghi tên phiên bản, thẻ đã chọn, đảo đang đứng và các bước ngay trước khi xảy ra lỗi. Nêu điều bạn chờ đợi và điều thực sự xảy ra. Nếu lỗi liên quan đến mốc lưu, ghi thêm bạn vừa lưu hay nạp mốc. Ảnh chụp thông báo rất hữu ích. Hãy che thông tin cá nhân trước khi chia sẻ và giữ bản sao dữ liệu chơi của mình.

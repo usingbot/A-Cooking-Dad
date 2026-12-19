@@ -1,0 +1,51 @@
+# Bảy người bạn trên đảo
+
+[Chọn bến trên hải đồ](Exploration.md) · [Tra phím điều khiển](Controls.md) · [Chuẩn bị đồ ăn](Cooking.md)
+
+Bạn có thể gặp **Cua Dừa** ngay trên đảo nhà. Để dành một trái dừa cho Cua, tới sát bục đàn và nhấn **F7**. Giải thử thách rồi chọn **Mời đi cùng**. Bố có thể rủ tối đa hai bạn đi bộ và cùng lên bè.
+
+Nếu **F7** mở sổ, hãy đóng sổ và bước sát bục đàn hơn. Muốn mở sổ ngay cả khi đứng cạnh bục, nhấn **Shift + F7**. Chọn một đảo trong mục **Chưa gặp** để ghim hướng đi trên hải đồ.
+
+## Tìm bạn và chuẩn bị quà
+
+Mỗi hàng gợi ý một món có thể mang theo. Bạn có thể làm quen trước, cho ăn sau khi kết bạn.
+
+| Bạn | Nơi gặp | Quà gợi ý |
+| --- | --- | --- |
+| Cua Dừa | Đảo Dừa | Dừa |
+| Cú Mơ | Đảo Cà Phê | Xoài |
+| Bê Bơ | Đảo Sữa | Cỏ khô |
+| Rái Nâu | Đảo Cacao | Cơm cuộn rong |
+| Thỏ Vừng | Đảo Cookie | Cà rốt |
+| Gấu Đào | Đảo Hoàng Hôn | Mật ong |
+| Chim Tuyết | Đảo Băng | Cá nướng than |
+
+## Giúp Cua Dừa giữ thành cát
+
+1. Nhìn từ bờ biển bên trái sang sân có cờ. Chọn vật liệu dưới bàn rồi bấm hoặc kéo qua các ô để đặt. Có thể xóa hoặc đặt đè để sửa.
+2. Chừa đường cho cua qua cổng theo chiều ngang. Tường chặn cả cua lẫn nước. Nếu cần băng qua hào, đặt cầu cho cua.
+3. Kiểm tra phía biển của sân và từng tháp. Khi đề yêu cầu cổng đôi, đặt hai cổng cùng cột và hai tháp ở hai đầu.
+4. Chọn **Thử lối và gọi sóng**. Quan sát đường cua đi và đường nước tràn. Nếu cua đã về đích mà tháp vẫn ngập, xem các ô đỏ và chắn lối nước tới tháp trước khi thử lại.
+
+## Gợi ý cho sáu thử thách khác
+
+- **Cú Mơ** cần tia sáng đi qua hai chiếc lá. Xoay đèn và lá, rồi chạm vào hạt khi hạt sáng.
+- **Bê Bơ** cần một lối qua vũng bùn. Mở cổng gỗ, chuyển cỏ về phía đường thoáng để dẫn bê về chuồng.
+- **Rái Nâu** có một chiếc giỏ cần chuyển qua sông. Xoay các đoạn máng tre cho hai đầu khớp với các vòng trên sông rồi thả giỏ.
+- **Thỏ Vừng** giấu khuôn dưới bột. Quét bốn dấu, nhặt khuôn vừa lộ rồi đặt lên viên bột.
+- **Gấu Đào** muốn nằm võng. Chọn chốt bên trái, kéo giỏ đào để cân hai bên, mời gấu lên và giữ võng yên.
+- **Chim Tuyết** cần trượt đến hộp thư. Kéo từ chim về phía hộp rồi thả. Có thể tận dụng cú nảy ở cột. Tăng lực khi phải qua băng nhám.
+
+**Làm lại** xóa các nước đi và giữ nguyên đề. **Đổi đề** chuyển sang lượt khác của riêng bạn thú ấy. Nếu muốn chơi tiếp sau, nhấn **Esc** rời bàn rồi **F6** để lưu. Những món đã đặt trên bàn được giữ lại. Hãy thả xong món đang kéo trước khi rời bàn.
+
+## Cùng đi, cùng chơi
+
+![Cú Mơ và Gấu Đào đi cùng Bố ra cầu gỗ](../media/screenshots/ban.webp)
+
+Mở **Shift + F7** để mời bạn đi dạo hoặc cho bạn về nhà. Khi đủ hai chỗ, chọn bạn sẽ nhường chỗ hoặc **Giữ nguyên** để quay lại. **Đổi thứ tự** cho bạn phía sau lên đi trước.
+
+Đứng gần bạn thú, nhấn **U** hoặc bấm chân dung của bạn muốn gặp. Chọn **Xoa đầu**, thả nút chuột rồi rê nhẹ qua trán hoặc má. Bấm nhanh một lần để cù. Chọn **Cho ăn** để lấy một phần phù hợp từ túi Bố.
+
+Muốn nghe bài riêng của từng bạn, quay lại bục đàn và chọn **Chơi nhạc**. Khi về Đảo Dừa, mở sổ và chọn **Hòa nhạc bãi biển** để soạn 16 nhịp và chụp ảnh cả nhóm.
+
+[Trở về bài đầu](Getting-Started.md) · [Trồng thêm thức ăn](Farming.md) · [Câu hỏi thường gặp](FAQ.md)

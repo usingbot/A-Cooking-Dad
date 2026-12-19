@@ -1,0 +1,15 @@
+A COOKING DAD 3D
+Quyền sử dụng bản chơi
+
+Chủ sở hữu A Cooking Dad 3D bảo lưu các quyền đối với mã nguồn, hình ảnh,
+âm thanh, nhân vật và nội dung gốc của dự án.
+
+Đối với bản game được chủ dự án phát hành chính thức, người chơi được
+tải về và chơi cá nhân theo điều khoản kèm bản đó. Việc xem trang giới
+thiệu này không cấp quyền sửa đổi, phân phối lại hay khai thác thương mại
+game và nội dung gốc của dự án.
+
+Các thành phần của bên thứ ba giữ giấy phép và thông báo riêng. Trong
+gói Windows, xem GODOT.txt để đọc thông báo của Godot và các thành phần
+đi kèm, cùng Nunito-OFL.txt cho phông chữ Nunito. Các điều khoản trên
+không hạn chế quyền đã được cấp riêng theo các giấy phép đó.
