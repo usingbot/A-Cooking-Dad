@@ -1,6 +1,6 @@
 # Vườn cây, mật ong và đồng cỏ
 
-[Bắt đầu ở Đảo Dừa](Getting-Started.md) · [Chọn bến](Exploration.md) · [Nấu cùng nguyên liệu vừa hái](Cooking.md)
+[Trang chính](../README.md) · [Bắt đầu ở Đảo Dừa](Getting-Started.md) · [Chọn bến](Exploration.md) · [Nấu cùng nguyên liệu vừa hái](Cooking.md)
 
 Để thử trồng cây ngay trên đảo nhà, hãy nhặt **một khúc gỗ** và **một quả chuối**. Cây chuối cho lứa mới sau khi hái hết trái, nên bạn có thể giữ luống này cho những lần về thăm Đảo Dừa.
 

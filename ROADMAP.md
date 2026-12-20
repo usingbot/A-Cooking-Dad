@@ -1,20 +1,23 @@
-# Con đường tới 1.0
+# Sau chuyến ra khơi đầu tiên
 
-[Trang chính](README.md) · [Thay đổi gần đây](CHANGELOG.md) · [Đọc Dev Log 13](devlogs/DevLog-13.md)
+[Trang chính](README.md) · [Bản 1.0.0](CHANGELOG.md) · [Đọc Dev Log 13](devlogs/DevLog-13.md)
 
-## Trước chuyến ra khơi chính thức
+![Bố và Cú Mơ ngắm biển ở Đảo Cà Phê](media/screenshots/hien.webp)
 
-| Việc đang theo dõi | Trải nghiệm cần kiểm tra |
+## Điều chúng mình đang theo dõi
+
+Sau bản **1.0.0**, những chuyến đi của bạn sẽ giúp chúng mình tìm ra chỗ cần sửa trước. Đây là những câu hỏi còn mở.
+
+| Trong chuyến đi | Điều bạn có thể kể lại |
 |---|---|
-| Độ mượt khi chơi lâu | Bố lái bè, câu cá lúc núi phun trào, mở bếp nhiều lần rồi trở về Dừa. Cần giữ được nhịp điều khiển ở cả chặng cuối. |
-| Chuyến đi đầu tiên | Một người mới có thể tự làm nước dừa, tìm Serika và nhận bè qua hướng dẫn trên đảo. |
-| Tiếp tục ván cũ | Đến đúng bến, kiểm tra hàng trên tàu, bạn đồng hành và món đang cầm sau khi mở lại. |
-| Bộ cài Windows | Tải về, giải nén trong thư mục trống, khởi động, chơi một ván mới rồi lưu và nạp lại. |
+| Lần đầu ở Đảo Dừa | Từ lúc nhặt dừa tới khi nhận bè, có bước nào khiến bạn phải mở hướng dẫn ngoài game? |
+| Sau một chuyến biển dài | Khi câu cá lúc núi phun trào hoặc vào bếp nhiều lần, thao tác có chậm đi? Bạn đã chơi bao lâu? |
+| Khi trở về từ ván cũ | Sau khi mở lại đúng thẻ, Bố đang ở đâu? Đồ trong khoang tàu, món đang cầm và bạn đồng hành có còn như lúc lưu? |
 
-## Sau khi bản chính ổn định
+## Gửi một lời nhắn
 
-Một ý tưởng đang được cân nhắc là cho người chơi thử pha đồ uống tự do tại Quầy Mây. Ý tưởng này chưa có trong bản chơi hiện tại và chưa có ngày ra mắt.
+Nếu bị lạc sau khi nhận bè, hãy kể bạn nhìn thấy gì ở bến và lúc nào bạn mở hải đồ. Nếu gặp lỗi, nhớ ghi phiên bản và những bước ngay trước đó. Hãy giữ tệp lưu trên máy và che thông tin cá nhân trước khi gửi ảnh.
 
-## Bạn muốn góp ý?
+[Góp ý cho chuyến đi](https://github.com/usingbot/A-Cooking-Dad/issues/new?template=feature_request.md) · [Báo lỗi](https://github.com/usingbot/A-Cooking-Dad/issues/new?template=bug_report.md) · [Đọc các trao đổi](https://github.com/usingbot/A-Cooking-Dad/issues)
 
-Một tình huống cụ thể giúp ích nhất. Chẳng hạn, nếu bị lạc sau khi nhận bè, hãy kể bạn nhìn thấy gì ở bến và lúc nào bạn mở hải đồ. Có thể dùng [mẫu góp ý](.github/ISSUE_TEMPLATE/feature_request.md) hoặc [mẫu báo lỗi](.github/ISSUE_TEMPLATE/bug_report.md).
+[Lần cập nhật mới nhất](https://github.com/usingbot/A-Cooking-Dad/releases/latest) · [Câu hỏi thường gặp](docs/FAQ.md)

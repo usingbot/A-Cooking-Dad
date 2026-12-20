@@ -2,7 +2,7 @@
 
 ![Toàn cảnh Đá Lửa khi núi phun trào](../media/islands/da-lua.webp)
 
-*Ảnh trong bài được chụp ở bản thử Road to 1.0 để minh họa hành trình.*
+*Bài viết kể lại một chặng phát triển của game. Ảnh minh họa được chụp trong quá trình hoàn thiện Road to 1.0.*
 
 Thả câu trên miệng núi lửa thì phải nhìn phao hay nhìn trời? Ở **Mount Ember**, bạn cần để ý cả hai. Kỳ này đưa sức nóng của Đá Lửa vào từng chuyến câu và cả những món nấu sau đó.
 

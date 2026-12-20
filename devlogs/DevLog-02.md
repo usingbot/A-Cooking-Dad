@@ -2,7 +2,7 @@
 
 ![Bố đứng cạnh bến Đảo Dừa lúc hoàng hôn](../media/banners/vinh.webp)
 
-*Ảnh trong bài được chụp ở bản thử Road to 1.0 để minh họa hành trình.*
+*Bài viết kể lại một chặng phát triển của game. Ảnh minh họa được chụp trong quá trình hoàn thiện Road to 1.0.*
 
 Từ bãi dừa nhìn ra phía bắc, bạn có thể tự chèo tới Đảo Băng không? Đó là chuyến đi chúng mình chọn để nối vùng biển mới với bãi cát quen thuộc trước nhà.
 

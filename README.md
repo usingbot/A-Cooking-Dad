@@ -1,127 +1,155 @@
-<p align="center"><img src="media/banners/vinh.webp" width="100%" alt="Bờ biển của Bố vào cuối ngày"></p>
+<p align="center"><img src="media/banners/vinh.webp" width="100%" alt="Bố và Serika bên chiếc bè trên Đảo Dừa lúc hoàng hôn"></p>
 
-<p align="center"><img src="media/banners/kettle.png" width="72" alt="Chiếc nồi bốc khói"></p>
-<h1 align="center">A Cooking Dad 3D</h1>
+<h1 align="center"><img src="media/banners/kettle.png" width="42" alt="Nồi súp của Bố"> A Cooking Dad 3D</h1>
 <p align="center"><strong>Sáng ra khơi, chiều về nhóm bếp.</strong></p>
 
-<p align="center"><a href="#tải-và-cài-đặt"><img src="media/banners/latest.png" width="332" alt="DOWNLOAD LATEST VERSION"></a><br><sub>Bản thử nội bộ · Chưa mở tải công khai</sub></p>
-<p align="center"><img src="media/banners/build.png" height="24" alt="1.0.0-rc.1"> <img src="media/banners/platform.png" height="24" alt="Windows x64"> <img src="media/banners/testing.png" height="24" alt="Đang thử nghiệm"></p>
+<p align="center">
+  <a href="https://github.com/usingbot/A-Cooking-Dad/releases/latest/download/A-Cooking-Dad-v1.0.0-Windows-x64.zip"><img src="media/banners/latest.png" width="332" alt="DOWNLOAD LATEST VERSION · Tải game cho Windows"></a>
+</p>
+<p align="center">
+  <img src="media/banners/build.png" height="23" alt="1.0.0">
+  <img src="media/banners/platform.png" height="23" alt="Windows x64">
+  <img src="media/banners/testing.png" height="23" alt="Đã phát hành">
+</p>
+<p align="center">
+  <a href="https://usingbot.github.io/A-Cooking-Dad/"><strong>▶ Xem gameplay</strong></a> ·
+  <a href="docs/Getting-Started.md">Cách chơi</a> ·
+  <a href="https://github.com/usingbot/A-Cooking-Dad/releases/latest">Bản mới nhất</a>
+</p>
 
 ## Một trái dừa, một chiếc bè
 
-Bữa đầu tiên trên Đảo Dừa bắt đầu ngay dưới chân Bố. Nhặt trái dừa trên cát, đưa lên thớt, mở nắp rồi nghiêng tay rót nước vào ly. Khi bạn đã làm xong một món, Serika có một chiếc bè chờ ở bến.
+Trên bãi cát Đảo Dừa có một trái dừa vừa rụng. Nhặt lên, mang về thớt, tự tay bổ rồi nghiêng quả rót đầy ly. Xong món đầu tiên, bạn đã có thể ra bến cờ đỏ nhận bè từ Serika.
 
-Từ đó, thực đơn ngày mai tùy bạn chọn. Rẽ sang Củ Cải hái cà rốt làm gỏi cuốn, tìm hạt cà phê cho buổi sáng, hay mang cần lên tận miệng núi lửa?
+**Tối nay Bố nấu gì?** Ghé Củ Cải hái cà rốt làm gỏi cuốn, buông cần ở bờ biển hay mang cần lên tận miệng núi lửa? Hải đồ mở ra **16 bến**, mỗi nơi lại có một món đáng thử.
 
-![Buổi sáng trên Đảo Dừa](media/islands/dua.webp)
+<p align="center">
+  <a href="https://usingbot.github.io/A-Cooking-Dad/"><img src="media/banners/choi-thu.gif" width="100%" alt="Bố ngâm chân ở suối nóng, vuốt bò Đốm, vẽ trái tim trên ly latte và múc kem dừa"></a><br>
+  <a href="https://usingbot.github.io/A-Cooking-Dad/"><strong>▶ Xem video chơi thử</strong></a> ·
+  <a href="https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.0.0/gameplay.mp4">Tải video MP4</a>
+</p>
 
 ## Một ngày trên đảo
 
-| Khi bạn muốn | Hãy thử |
+| Lúc nào | Làm gì cho vui? |
 |---|---|
-| Làm món đầu tiên | [Bổ dừa và nhận bè](docs/Getting-Started.md) |
-| Đi thật xa | [Ghim bến trên hải đồ](docs/Exploration.md) rồi lái theo hướng đã chọn |
-| Ngồi yên nghe sóng | Ghé ban công trên Đảo Cà Phê và chọn **Ngồi ngắm biển** |
-| Đổi vị cho bữa tối | [Câu một con cá](docs/Fishing.md) và [trở về bếp](docs/Cooking.md) |
-| Có bạn đi cùng | [Tìm bục đàn và làm quen với một bạn thú](docs/Pets.md) |
+| Sáng sớm | [Tưới luống chuối](docs/Farming.md) rồi rủ [Cua Dừa](docs/Pets.md) lên bè. |
+| Buổi trưa | [Tự lái sang Đảo Cà Phê](docs/Exploration.md), pha một ly Espresso và ngồi nghe sóng ngoài hiên. |
+| Xế chiều | [Buông cần từ boong tàu](docs/Fishing.md). Giữ lại con cá đẹp nhất để khoe. |
+| Tối đến | [Chiên cá](docs/Cooking.md), canh màu từng mặt rồi bưng ra bàn. |
 
 ## Album chuyến đi
 
-| Bên biển | Lên đồi |
-|---|---|
-| ![Nghỉ bên ban công](media/screenshots/hien.webp) | ![Cao nguyên Cà Phê](media/islands/ca-phe.webp) |
-| ![Bến Cá Hề](media/islands/ca-he.webp) | ![Vịnh Chuối Cong](media/islands/rung.webp) |
-| ![Hồ băng giữa rừng thông](media/islands/bang.webp) | ![Tre phát sáng ở Rừng Lưu Ly](media/islands/luu-ly.webp) |
+![Nắng sớm trên bãi cát và căn bếp Đảo Dừa](media/islands/dua.webp)
 
-*Ảnh chụp trong game. Một số góc máy được đặt riêng để nhìn rõ cảnh khi ẩn giao diện.*
+<p align="center">
+  <img src="media/islands/ca-phe.webp" width="49%" alt="Đồi cà phê và quán mái đỏ">
+  <img src="media/screenshots/hien.webp" width="49%" alt="Bố ngồi nghỉ bên Cú Mơ ngoài hiên quán"><br>
+  <sub>Từ đồi cà phê xuống hiên quán nhìn ra biển</sub>
+</p>
+<p align="center">
+  <img src="media/islands/ca-he.webp" width="49%" alt="Quầy cá nóc bên bến Cá Hề">
+  <img src="media/islands/rung.webp" width="49%" alt="Cầu gỗ ở Vịnh Chuối Cong"><br>
+  <sub>Bến Cá Hề và lối qua suối ở Vịnh Chuối Cong</sub>
+</p>
+<p align="center">
+  <img src="media/islands/bang.webp" width="49%" alt="Hồ băng giữa rừng thông">
+  <img src="media/islands/luu-ly.webp" width="49%" alt="Tre phát sáng ở Rừng Lưu Ly"><br>
+  <sub>Mặt hồ Đảo Băng và ánh tre đêm ở Rừng Lưu Ly</sub>
+</p>
 
-## Mười sáu bến, bắt đầu từ đâu?
+*Ảnh chụp trong game. Một số cảnh dùng góc máy riêng và ẩn giao diện để bạn nhìn rõ phong cảnh.*
 
-Bạn có thể đi trọn hành trình từ **Đảo Dừa**. Nếu muốn ghé thẳng Bếp Lá hoặc vành hồ, chọn **Vịnh Chuối Cong** hoặc **Đá Lửa** ở màn hình đầu. Mỗi thẻ giữ mốc lưu riêng.
+## Chọn một bến trên hải đồ
 
-![Bến Đá Lửa trong đợt phun trào](media/islands/da-lua.webp)
+**Đảo Dừa** là nơi bắt đầu hành trình chính. Bạn có thể đi khắp quần đảo bằng chiếc bè của mình. Nếu muốn ghé thẳng Bếp Lá hoặc vành núi lửa, hãy chọn thẻ **Vịnh Chuối Cong** hoặc **Đá Lửa** khi mở game. Mỗi thẻ có mốc lưu riêng.
 
-**Đi về phía đông** để gặp những người làm cà phê, chăm bò và chế biến cacao. Ghé Đảo Cookie mua trứng trước khi vượt biển về phía tây. Ở **Suối Mây**, có một giỏ luộc trứng đặt cạnh bồn ngâm chân.
+![Toàn cảnh Đá Lửa trong đợt phun trào](media/islands/da-lua.webp)
 
-| Đảo Sữa | Đảo Cacao | Suối Mây |
-|---|---|---|
-| ![Đảo Sữa](media/islands/sua.webp) | ![Đảo Cacao](media/islands/cacao.webp) | ![Suối Mây](media/islands/suoi.webp) |
+**Đi về phía đông** để gặp những người làm cà phê, chăm bò và chế biến ca cao. Ghé Đảo Cookie mua trứng trước khi vượt biển về phía tây. Ở **Suối Mây**, bạn có thể luộc trứng ngay bên bồn ngâm chân.
 
-[Chọn tuyến đường và xem danh sách bến](docs/Exploration.md)
+<p align="center">
+  <img src="media/islands/sua.webp" width="49%" alt="Đồng cỏ và đàn bò trên Đảo Sữa">
+  <img src="media/islands/suoi.webp" width="49%" alt="Bồn ngâm chân ở Suối Mây">
+</p>
+
+[Chọn tuyến đường qua 16 bến](docs/Exploration.md) · [Tra phím lái tàu](docs/Controls.md)
 
 ## Từ thớt gỗ đến đĩa ăn
 
-Đưa nấm từ giỏ sang thớt để chuẩn bị nồi súp. Khi chuyển sang chảo cá, hãy nhớ mặt nào vừa chạm chảo. Muốn làm món ngọt, ghé Ong Mật xếp bánh kếp. Bạn tự chọn lúc dừng và rưới mật.
+![Căn bếp ngoài trời trên Đảo Dừa](media/cooking/bep.webp)
 
-![Góc bếp trên Đảo Dừa](media/cooking/bep.webp)
+**Bữa trưa** có thể bắt đầu bằng ba nhát dao thái nấm. Đưa nấm từ giỏ lên thớt, thái xong thả vào nồi, thêm nước rồi nhóm bếp. Nếu muốn đổi vị, hãy thử cuốn bánh tráng cùng cà rốt vừa hái ở Củ Cải.
 
-| Chuẩn bị nguyên liệu | Bữa ăn ở Củ Cải |
-|---|---|
-| ![Từ giỏ đến thớt](media/cooking/nam.webp) | ![Gỏi cuốn](media/cooking/goi.webp) |
+<p align="center">
+  <img src="media/cooking/nam.webp" width="49%" alt="Nấm trên thớt bên nồi súp">
+  <img src="media/cooking/goi.webp" width="49%" alt="Đĩa gỏi cuốn miệt vườn đã bày xong">
+</p>
 
-Nếu thiếu một nguyên liệu, chọn nó trong công thức để xem có thể tìm ở đâu. [Xem hướng dẫn nấu ăn](docs/Cooking.md)
+**Món tráng miệng** hôm nay là tháp bánh kếp ở Ong Mật. Canh cho từng chiếc rơi đúng tâm. Xếp thêm một tầng nữa hay rưới mật luôn?
+
+[Mở sổ tay nấu ăn và pha cà phê](docs/Cooking.md)
 
 ## Khi phao giật
 
-Ở bờ biển, thử một cú ném ngắn. Khi phao giật, bấm chuột trái rồi giữ hoặc thả để ô xanh bám theo cá. Phím **0** mở sổ với **80 loài** cho bạn tìm dần.
+Ở bờ biển, thử một cú ném ngắn. Khi phao giật, bấm chuột trái rồi giữ hoặc thả để ô xanh bám theo cá. Nhấn **0** để mở sổ với **80 loài** cho bạn tìm dần.
 
-![Câu bên bờ biển](media/fishing/bien.webp)
+<p align="center">
+  <img src="media/fishing/bien.webp" width="49%" alt="Bố thả phao bên bờ biển">
+  <img src="media/fishing/ho.webp" width="49%" alt="Câu trên vành hồ dung nham">
+</p>
 
-Trên vành **Mount Ember**, dây câu nóng lên khi giằng co. Canh lúc nhả dây và đợi đá rơi qua trước khi ném về phía xoáy vàng.
+Trên vành **Mount Ember**, dây câu nóng lên khi giằng co. Nhả một nhịp để dây nguội. Trong đợt phun trào, chờ đá rơi qua rồi ném đón đầu xoáy vàng.
 
-![Câu trên hồ dung nham](media/fishing/ho.webp)
+[Học cách quăng câu và giữ dây trên hồ nóng](docs/Fishing.md)
 
-[Từ cú ném đầu tiên đến cách giữ dây ở hồ nóng](docs/Fishing.md)
+## Để dành một trái cho ngày mai
 
-## Để dành hạt cho ngày mai
+Chừa một quả chuối để trồng cạnh nhà. Trong lúc chờ cây lớn, thử ghé bục đàn và giúp Cua Dừa giữ thành cát. Mỗi người bạn có một thử thách riêng. Bố có thể rủ hai bạn đi cùng, cả trên đảo lẫn trên bè.
 
-Thu hoạch xong, hãy giữ lại hạt, lấy nước và gieo cho chuyến sau. Khi đi ngang bục đàn, thử dừng lại nghe một đoạn nhạc. Mỗi bạn thú có một thử thách riêng. Bạn có thể mời hai bạn đi cùng Bố.
-
-| Luống vườn Củ Cải | Cú Mơ và Gấu Đào |
-|---|---|
-| ![Luống trên đảo](media/screenshots/vuon.webp) | ![Hai bạn nhỏ của Bố](media/screenshots/ban.webp) |
+<p align="center">
+  <img src="media/screenshots/vuon.webp" width="49%" alt="Bố bên luống rau trên Đảo Củ Cải">
+  <img src="media/screenshots/ban.webp" width="49%" alt="Cú Mơ và Gấu Đào cùng Bố ra cầu gỗ">
+</p>
 
 [Trồng và thu hoạch](docs/Farming.md) · [Làm quen cả bảy bạn thú](docs/Pets.md)
 
 ## Tải và cài đặt
 
-**Chưa có bản ổn định để tải công khai.** Bản thử Windows có thể bị giật kéo dài ở Đá Lửa và Suối Mây. [Xem tình trạng bản thử](CHANGELOG.md)
+1. **[Tải game cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/latest/download/A-Cooking-Dad-v1.0.0-Windows-x64.zip)**. Nếu đã có ván cũ, hãy [sao lưu trước khi đổi bản](docs/FAQ.md).
+2. Giải nén **toàn bộ ZIP** vào thư mục mới. Giữ các tệp đi kèm cạnh game.
+3. Mở **A Cooking Dad.exe** rồi nhấn **1** để đến Đảo Dừa.
 
-Khi bản ổn định mở tải, hãy tải gói ZIP **Windows x64**, giải nén toàn bộ vào thư mục mới rồi mở **A Cooking Dad.exe**. Giữ các tệp đi kèm cạnh game. Chọn **1** để bắt đầu trên Đảo Dừa.
+**WASD** để đi, **E** để tương tác, **I** mở túi, **G** mở hải đồ. Rời hoạt động rồi nhấn **F6** để lưu. Nhấn **F9**, chọn mốc và nhấn **F9** lần nữa để tiếp tục.
 
-- **WASD** để đi, **E** để tương tác, **I** mở túi, **G** mở hải đồ.
-- Rời hoạt động rồi nhấn **F6** để lưu. Nhấn **F9**, chọn mốc và nhấn **F9** lần nữa để tiếp tục.
-- Đã có ván cũ? [Sao lưu trước khi đổi phiên bản](docs/FAQ.md).
-
-[Bắt đầu chơi](docs/Getting-Started.md) · [Bảng điều khiển](docs/Controls.md) · [Câu hỏi thường gặp](docs/FAQ.md)
+[Bắt đầu chơi](docs/Getting-Started.md) · [Bàn phím và chuột](docs/Controls.md) · [Câu hỏi thường gặp](docs/FAQ.md) · [Bản mới nhất và SHA-256](https://github.com/usingbot/A-Cooking-Dad/releases/latest)
 
 ## Cấu hình hệ thống
 
-Bản thử dành cho **Windows x64**, dùng bàn phím và chuột. Máy đã thử dùng Intel Core i7-3770 và NVIDIA GeForce GTX 750 Ti, ở 1280 × 720 và 1920 × 1080. Chưa xác định được cấu hình tối thiểu hay khuyến nghị. Tốc độ có thể giảm rõ rệt khi chơi lâu.
+Game dùng **Windows 64 bit**, bàn phím và chuột. Máy đã thử dùng Intel Core i7-3770 và NVIDIA GeForce GTX 750 Ti ở 1280 × 720 và 1920 × 1080. Nhóm chưa xác định cấu hình tối thiểu hay khuyến nghị. [Xem ghi chú hiệu năng](CHANGELOG.md)
 
 ## Nhật ký phát triển
 
-![Đá Lửa về đêm](media/islands/dem.webp)
+![Đảo Đá Lửa về đêm](media/islands/dem.webp)
 
-**[13 · Road to 1.0](devlogs/DevLog-13.md)** · [Những thay đổi gần đây](CHANGELOG.md)
+**[13 · Road to 1.0](devlogs/DevLog-13.md)** · 20/12/2026 · [Các thay đổi của bản 1.0.0](CHANGELOG.md)
 
-[12 · Quần đảo Núi Lửa](devlogs/DevLog-12.md)  ·  [11 · Tropical Reborn](devlogs/DevLog-11.md)  ·  [10 · Vịnh Chuối Cong](devlogs/DevLog-10.md)
-
-[09 · Một vòng bảy đảo](devlogs/DevLog-09.md)  ·  [08 · Từ chuyến đi biển đến bữa cơm](devlogs/DevLog-08.md)  ·  [07 · Về lại căn bếp](devlogs/DevLog-07.md)
-
-[06 · Bếp và bến đảo](devlogs/DevLog-06.md)  ·  [05 · Quần đảo Cà Phê](devlogs/DevLog-05.md)  ·  [04 · Cần câu và sổ tay gia đình](devlogs/DevLog-04.md)
-
-[03 · Đảo nhà và những chuyến câu](devlogs/DevLog-03.md)  ·  [02 · Vượt bờ dừa](devlogs/DevLog-02.md)  ·  [01 · Bữa trưa đầu tiên](devlogs/DevLog-01.md)
+| Chặng | Nhật ký |
+|---|---|
+| Miệng núi lửa | [12 · Quần đảo Núi Lửa](devlogs/DevLog-12.md) · [11 · Tropical Reborn](devlogs/DevLog-11.md) · [10 · Vịnh Chuối Cong](devlogs/DevLog-10.md) |
+| Bạn đồng hành | [09 · Một vòng bảy đảo](devlogs/DevLog-09.md) · [08 · Từ chuyến đi biển đến bữa cơm](devlogs/DevLog-08.md) · [07 · Về lại căn bếp](devlogs/DevLog-07.md) |
+| Đồi cà phê | [06 · Bếp và bến đảo](devlogs/DevLog-06.md) · [05 · Quần đảo Cà Phê](devlogs/DevLog-05.md) · [04 · Cần câu và sổ tay gia đình](devlogs/DevLog-04.md) |
+| Bữa cơm nhà | [03 · Đảo nhà và những chuyến câu](devlogs/DevLog-03.md) · [02 · Vượt bờ dừa](devlogs/DevLog-02.md) · [01 · Bữa trưa đầu tiên](devlogs/DevLog-01.md) |
 
 ## Chặng tới
 
-Ưu tiên lúc này là giữ nhịp điều khiển khi đi xa, kiểm tra trải nghiệm ngày đầu và thử lại việc chuyển ván cũ. [Theo dõi lộ trình](ROADMAP.md)
+Lần đầu ra khơi, bạn tìm được Serika ngay chứ? Chúng mình đang theo dõi những chỗ dễ lạc, độ mượt khi chơi lâu và việc mở lại ván cũ. [Xem lộ trình](ROADMAP.md)
 
 ## Gửi một lời nhắn từ đảo
 
-Để kể lại một lỗi, hãy ghi tên đảo, phiên bản, việc vừa làm và điều bạn thấy. Chỉ chia sẻ ảnh đã kiểm tra thông tin riêng tư.
+[Báo lỗi](https://github.com/usingbot/A-Cooking-Dad/issues/new?template=bug_report.md) · [Góp ý](https://github.com/usingbot/A-Cooking-Dad/issues/new?template=feature_request.md) · [Xem các trao đổi](https://github.com/usingbot/A-Cooking-Dad/issues)
 
-[Mẫu báo lỗi](.github/ISSUE_TEMPLATE/bug_report.md) · [Mẫu góp ý](.github/ISSUE_TEMPLATE/feature_request.md)
+Hãy kể tên đảo, phiên bản, việc vừa làm và điều bạn thấy. Nhớ che thông tin cá nhân trên ảnh trước khi gửi. GitHub yêu cầu đăng nhập để gửi bài.
 
 ## Bản quyền
 

@@ -2,7 +2,7 @@
 
 ![Cú Mơ và Gấu Đào đi cùng Bố ra cầu gỗ](../media/screenshots/ban.webp)
 
-*Ảnh trong bài được chụp ở bản thử Road to 1.0 để minh họa hành trình.*
+*Bài viết kể lại một chặng phát triển của game. Ảnh minh họa được chụp trong quá trình hoàn thiện Road to 1.0.*
 
 Tiếng trống đầu tiên trên bè có thể đến từ một chú cua. Trong **Một vòng bảy đảo**, mỗi lần ghé bờ là một dịp tìm bạn chơi cùng, học một giai điệu và đem nó về bãi biển Đảo Dừa.
 

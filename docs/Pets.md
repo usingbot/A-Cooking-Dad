@@ -1,6 +1,6 @@
 # Bảy người bạn trên đảo
 
-[Chọn bến trên hải đồ](Exploration.md) · [Tra phím điều khiển](Controls.md) · [Chuẩn bị đồ ăn](Cooking.md)
+[Trang chính](../README.md) · [Chọn bến trên hải đồ](Exploration.md) · [Tra phím điều khiển](Controls.md) · [Chuẩn bị đồ ăn](Cooking.md)
 
 Bạn có thể gặp **Cua Dừa** ngay trên đảo nhà. Để dành một trái dừa cho Cua, tới sát bục đàn và nhấn **F7**. Giải thử thách rồi chọn **Mời đi cùng**. Bố có thể rủ tối đa hai bạn đi bộ và cùng lên bè.
 

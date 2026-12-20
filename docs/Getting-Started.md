@@ -1,10 +1,12 @@
 # Chuyến biển đầu tiên
 
+[Trang chính](../README.md) · [Tải game cho Windows](https://github.com/usingbot/A-Cooking-Dad/releases/latest/download/A-Cooking-Dad-v1.0.0-Windows-x64.zip) · [Xem video chơi thử](https://usingbot.github.io/A-Cooking-Dad/)
+
 Chọn **Đảo Dừa** để bắt đầu từ bãi cát. Chỉ cần làm xong một ly nước dừa là bạn có thể nhận bè riêng. Cứ để dành chuyện câu cá và đổi vé cho lúc muốn thử tàu khách.
 
 ## Mở game trên Windows x64
 
-Giải nén toàn bộ tệp ZIP vào một thư mục riêng. Giữ nguyên các tệp trong đó, kể cả `ACD-Metrics.exe` bên cạnh `A Cooking Dad.exe`. Nhấp đúp vào **A Cooking Dad.exe** rồi chọn một thẻ bằng chuột hoặc phím số.
+Nếu có ván cũ, hãy [sao lưu](FAQ.md) trước khi đổi bản. Giải nén toàn bộ tệp ZIP vào một thư mục riêng. Giữ nguyên các tệp trong đó, kể cả `ACD-Metrics.exe` bên cạnh `A Cooking Dad.exe`. Nhấp đúp vào **A Cooking Dad.exe** rồi chọn một thẻ bằng chuột hoặc phím số.
 
 | Thẻ | Điểm xuất phát | Thử làm gì trước? |
 | --- | --- | --- |

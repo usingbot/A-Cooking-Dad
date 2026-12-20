@@ -2,7 +2,7 @@
 
 ![Mặt hồ băng giữa rừng thông tuyết](../media/islands/bang.webp)
 
-*Ảnh trong bài được chụp ở bản thử Road to 1.0 để minh họa hành trình.*
+*Bài viết kể lại một chặng phát triển của game. Ảnh minh họa được chụp trong quá trình hoàn thiện Road to 1.0.*
 
 Đứng trên cầu gỗ, bạn thấy một khoảng nước trống ngay bên kia cọc. Kỳ này, chúng mình muốn bạn tự ngắm vào khoảng trống ấy rồi theo dõi phao từ chính nơi Bố đang đứng.
 

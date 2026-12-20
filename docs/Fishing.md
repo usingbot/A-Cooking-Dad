@@ -1,6 +1,6 @@
 # Câu cá từ bờ biển đến hồ dung nham
 
-[Bản đồ các bến](Exploration.md) · [Đem cá về bếp](Cooking.md) · [Bảng phím](Controls.md)
+[Trang chính](../README.md) · [Bản đồ các bến](Exploration.md) · [Đem cá về bếp](Cooking.md) · [Bảng phím](Controls.md)
 
 Ở Đảo Dừa, tìm **rương cạnh Serika** tại bến cờ đỏ phía đông. Nếu chưa có cần, chọn nhận dụng cụ miễn phí. Nhấn **R** để cầm hoặc cất cần. Ở chuyến ghé **Đá Lửa**, ô **1** cũng có sẵn cần trong thiết lập ban đầu.
 

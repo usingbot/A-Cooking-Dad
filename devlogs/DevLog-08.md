@@ -2,7 +2,7 @@
 
 ![Chiếc võng trên Đảo Hoàng Hôn](../media/islands/hoang-hon.webp)
 
-*Ảnh trong bài được chụp ở bản thử Road to 1.0 để minh họa hành trình.*
+*Bài viết kể lại một chặng phát triển của game. Ảnh minh họa được chụp trong quá trình hoàn thiện Road to 1.0.*
 
 Đã mất công lựa một con cá đẹp ở cầu gỗ, sao lại để nó vụt qua trên màn hình khi vừa chín? Kỳ này dành thêm thời gian cho cả lúc nướng lẫn lúc ngắm thành quả.
 

@@ -2,7 +2,7 @@
 
 ![Bếp bên bờ biển Đảo Dừa](../media/cooking/bep.webp)
 
-*Ảnh trong bài được chụp ở bản thử Road to 1.0 để minh họa hành trình.*
+*Bài viết kể lại một chặng phát triển của game. Ảnh minh họa được chụp trong quá trình hoàn thiện Road to 1.0.*
 
 Bữa cơm đầu tiên trên đảo bắt đầu bằng ba nhát dao cắt nấm. Nhìn lại những ngày đầu của **A Cooking Dad 3D**, điều chúng mình muốn người chơi nhớ là cảm giác tự tay nấu một món rồi bưng ra bàn cho cả nhà.
 

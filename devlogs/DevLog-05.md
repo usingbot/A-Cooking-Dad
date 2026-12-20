@@ -2,7 +2,7 @@
 
 ![Quán mái đỏ dưới đồi cà phê](../media/islands/ca-phe.webp)
 
-*Ảnh trong bài được chụp ở bản thử Road to 1.0 để minh họa hành trình.*
+*Bài viết kể lại một chặng phát triển của game. Ảnh minh họa được chụp trong quá trình hoàn thiện Road to 1.0.*
 
 Một ly Latte có thể bắt đầu ở chuồng bò, cách máy pha cả một chuyến bè. Quần đảo Cà Phê ra đời để bạn được theo từng nguyên liệu từ đồi cây, đồng cỏ đến chiếc tách ở Quầy Mây.
 

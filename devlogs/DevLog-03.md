@@ -2,7 +2,7 @@
 
 ![Chờ cá đớp phao ngoài bến](../media/fishing/bien.webp)
 
-*Ảnh trong bài được chụp ở bản thử Road to 1.0 để minh họa hành trình.*
+*Bài viết kể lại một chặng phát triển của game. Ảnh minh họa được chụp trong quá trình hoàn thiện Road to 1.0.*
 
 Có những hôm một con cá đã đủ khiến Bố bước chậm hẳn. Ở kỳ này, chúng mình muốn cả vị trí thả phao lẫn cách thu xếp hành lý đều ảnh hưởng đến chuyến câu.
 

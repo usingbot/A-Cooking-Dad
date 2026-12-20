@@ -1,6 +1,6 @@
 # Ra khơi và tìm đường trên 16 bến
 
-[Nhận bè đầu tiên](Getting-Started.md) · [Phím lái tàu](Controls.md) · [Câu ngoài khơi](Fishing.md)
+[Trang chính](../README.md) · [Nhận bè đầu tiên](Getting-Started.md) · [Phím lái tàu](Controls.md) · [Câu ngoài khơi](Fishing.md)
 
 Từ Đảo Dừa, bạn có thể ngược lên phía bắc tìm băng tuyết, sang phía đông theo hương cà phê hoặc đi về phía tây để câu cá trên miệng núi lửa.
 

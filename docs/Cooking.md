@@ -1,6 +1,6 @@
 # Từ thớt dừa đến bàn ăn
 
-[Bắt đầu ở Đảo Dừa](Getting-Started.md) · [Tìm nguyên liệu trên các đảo](Exploration.md) · [Làm vườn](Farming.md)
+[Trang chính](../README.md) · [Bắt đầu ở Đảo Dừa](Getting-Started.md) · [Tìm nguyên liệu trên các đảo](Exploration.md) · [Làm vườn](Farming.md)
 
 Nhấn **F4** để mở **Sổ công thức**. Chọn một món và xem nguyên liệu còn thiếu. Nút **Chỉ đường** giúp bạn tìm nguyên liệu hoặc bếp. Nếu đã đứng ở bếp món đảo, chọn **Nấu được** để xem những món có thể làm ngay.
 

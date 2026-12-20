@@ -2,7 +2,7 @@
 
 ![Mơ mang ly cà phê ra bến](../media/screenshots/mo.webp)
 
-*Ảnh trong bài được chụp ở bản thử Road to 1.0 để minh họa hành trình.*
+*Bài viết kể lại một chặng phát triển của game. Ảnh minh họa được chụp trong quá trình hoàn thiện Road to 1.0.*
 
 **Tropical Reborn** đặt một trái dừa ngay trên hành trình ra biển. Mục tiêu là để người mới làm quen với căn bếp, thử cầm món vừa làm rồi tự lái bè sang đảo khác ngay trong chuyến đầu tiên.
 

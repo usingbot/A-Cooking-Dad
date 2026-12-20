@@ -1,12 +1,12 @@
 # Câu hỏi thường gặp
 
-[Bắt đầu chơi](Getting-Started.md) · [Bảng phím](Controls.md) · [Hải đồ và các bến](Exploration.md)
+[Trang chính](../README.md) · [Bắt đầu chơi](Getting-Started.md) · [Bảng phím](Controls.md) · [Hải đồ và các bến](Exploration.md)
 
 ## Mở game và lưu hành trình
 
 ### Tôi mở tệp nào trên Windows?
 
-Giải nén toàn bộ ZIP trước, sau đó mở **A Cooking Dad.exe**. Giữ các tệp đi kèm trong cùng thư mục và giữ nguyên tên. Bạn có thể chơi ngay từ thư mục vừa giải nén.
+Chọn [gói game dành cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/latest/download/A-Cooking-Dad-v1.0.0-Windows-x64.zip). Giải nén toàn bộ ZIP rồi mở **A Cooking Dad.exe**. Giữ các tệp đi kèm trong cùng thư mục và giữ nguyên tên. Bạn có thể chơi ngay từ thư mục vừa giải nén.
 
 ### Tôi đã chơi ở Đảo Dừa. Vì sao sang Đá Lửa lại thấy túi khác?
 
@@ -21,6 +21,10 @@ Nếu thấy câu hỏi **Lưu ván mới?**, hãy đọc số mốc được gi
 ### Tôi nên làm gì trước khi đổi phiên bản?
 
 Thoát game. Nhấn **Windows + R**, nhập `%APPDATA%\A Cooking Dad` và nhấn **Enter**. Sao chép cả thư mục lưu sang một nơi riêng rồi giải nén bản mới vào thư mục chơi mới. Thẻ 1 có thể đọc mốc chính cũ, thẻ 2 có thể đọc mốc Vịnh cũ. Kiểm tra đúng mốc và đồ trong túi trước khi lưu tiếp.
+
+### Ván của tôi ở San Hô, Huyền Quang hoặc Đảo Núi. Tôi đi đâu tiếp?
+
+Trên hải đồ 1.0.0, ba bến này đã tạm nghỉ. Ghim cũ chuyển tới **Cá Hề** nếu trước đó bạn chọn San Hô, **Ong Mật** nếu chọn Huyền Quang và **Củ Cải** nếu chọn Đảo Núi. Bạn có thể tìm lại sản vật và công việc ở những bến này. [Xem bảng đổi bến](../CHANGELOG.md)
 
 ## Đi lại và tìm đường
 
@@ -77,3 +81,5 @@ Mở **F3** để tìm **Đổi phím**, **Cỡ chữ trong bảng** và các t�
 ### Tôi cần ghi lại gì khi gặp lỗi?
 
 Ghi tên phiên bản, thẻ đã chọn, đảo đang đứng và các bước ngay trước khi xảy ra lỗi. Nêu điều bạn chờ đợi và điều thực sự xảy ra. Nếu lỗi liên quan đến mốc lưu, ghi thêm bạn vừa lưu hay nạp mốc. Ảnh chụp thông báo rất hữu ích. Hãy che thông tin cá nhân trước khi chia sẻ và giữ bản sao dữ liệu chơi của mình.
+
+[Gửi báo lỗi](https://github.com/usingbot/A-Cooking-Dad/issues/new?template=bug_report.md) · [Góp ý](https://github.com/usingbot/A-Cooking-Dad/issues/new?template=feature_request.md) · [Xem các trao đổi](https://github.com/usingbot/A-Cooking-Dad/issues)

@@ -1,6 +1,6 @@
 # Bàn phím và chuột
 
-[Chuyến biển đầu tiên](Getting-Started.md) · [Câu cá](Fishing.md) · [Ra khơi](Exploration.md)
+[Trang chính](../README.md) · [Chuyến biển đầu tiên](Getting-Started.md) · [Câu cá](Fishing.md) · [Ra khơi](Exploration.md)
 
 Các phím dưới đây dùng thiết lập ban đầu. Một số phím đổi tác dụng khi bạn mở túi, đặt công trình hoặc cầm lái. Hãy nhìn tên thao tác cạnh phím trên màn hình.
 

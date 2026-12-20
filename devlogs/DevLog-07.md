@@ -2,7 +2,7 @@
 
 ![Nấm đã lên thớt, cạnh nồi và lọ muối](../media/cooking/nam.webp)
 
-*Ảnh trong bài được chụp ở bản thử Road to 1.0 để minh họa hành trình.*
+*Bài viết kể lại một chặng phát triển của game. Ảnh minh họa được chụp trong quá trình hoàn thiện Road to 1.0.*
 
 Có hôm bạn muốn tự tay đảo từng mẻ hạt. Có hôm bạn chỉ cần đủ bột cho một buổi chiều ở quán. **Về lại căn bếp** tìm cách giữ cả hai nhịp chơi ấy.
 

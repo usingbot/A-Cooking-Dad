@@ -2,7 +2,7 @@
 
 ![Thác nước bên xưởng cacao](../media/islands/cacao.webp)
 
-*Ảnh trong bài được chụp ở bản thử Road to 1.0 để minh họa hành trình.*
+*Bài viết kể lại một chặng phát triển của game. Ảnh minh họa được chụp trong quá trình hoàn thiện Road to 1.0.*
 
 Chỉ cần nghiêng hộp hạt thêm một chút, lượng cà phê rơi xuống máy xay đã khác. Kỳ này thử đưa những quyết định nhỏ như thế vào từng công đoạn, từ xưởng rang tới bếp ở bến.
 
