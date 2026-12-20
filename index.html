@@ -2,52 +2,97 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#063e43">
-<meta name="description" content="Xem một ngày trong bếp đảo của Bố và tải A Cooking Dad 3D cho Windows.">
-<title>Một sáng trên đảo · A Cooking Dad 3D</title>
-<link rel="icon" href="media/banners/kettle.png">
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at 78% 12%,#11817d,transparent 65%),linear-gradient(156deg,#073b43,#06333d);color:#fff6e3;font:17px/1.5 "Segoe UI",system-ui,sans-serif;min-height:100vh}
-main{width:min(1060px,92vw);margin:auto;padding:24px 0 36px}
-nav,header,footer,a{display:flex;align-items:center;gap:12px}
-nav,header,footer{justify-content:space-between}
-a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px;font-weight:600}
-a:hover{color:#ffd388}
-a:focus-visible,video:focus-visible{outline:3px solid #ffda91;outline-offset:5px}
-nav{font-size:15px;border-bottom:1px solid #c0fff344;padding-bottom:17px}
-nav a:first-child{text-decoration:none;font-size:20px;font-weight:800}
-nav img{width:44px;height:44px}
-header{margin:clamp(21px,4vh,52px) 0 23px;align-items:flex-end}
-small{font-size:13px;font-weight:700;letter-spacing:.16em;color:#9de9d6}
-h1{font:700 clamp(36px,5vw,64px)/1.12 Georgia,serif;letter-spacing:-.04em;margin:5px 0 0}
-.download{border-radius:40px;padding:14px 26px;background:#ffda91;color:#143c3b;text-decoration:none;font-weight:750;box-shadow:0 4px 0 #cd8a54;margin-bottom:4px}
-.download:hover{background:#ffebbe;color:#063e43}
-figure{padding:6px;margin:0;background:#fff1ce;border-radius:24px;box-shadow:0 16px 42px #001b2955;overflow:hidden}
-video{width:100%;aspect-ratio:16/9;display:block;border-radius:18px;background:#002933;object-fit:contain}
-footer{font-size:15px;color:#d2f3e9;margin:19px 5px;flex-wrap:wrap}
-footer p{margin:0}
-@media(max-width:740px){main{padding-top:16px}nav,footer{font-size:14px}nav a:first-child{font-size:16px;gap:6px}nav img{width:34px;height:34px}header{display:contents}header div{margin:30px 0 20px}main{display:flex;flex-direction:column}figure{padding:4px;border-radius:15px}video{border-radius:11px}.download{order:2;justify-content:center}footer{order:1;margin:16px 0 26px}small{font-size:11px}}
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Cooking Dad 3D · Tải game cho Windows và Android</title>
+<meta name="description" content="Làm một ly nước dừa, gặp Serika rồi lái bè đi tìm nguyên liệu giữa 16 bến đảo. Xem gameplay và tải A Cooking Dad 3D cho Windows hoặc Android.">
+<link rel="canonical" href="https://usingbot.github.io/A-Cooking-Dad/">
+<meta name="theme-color" content="#fff6e2">
+<meta property="og:image" content="https://usingbot.github.io/A-Cooking-Dad/media/banners/vinh.webp">
+<link rel="icon" href="media/android/kettle.svg">
+<link rel="preload" href="media/android/Nunito.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="island.css">
+<script src="island.js" defer></script>
 </head>
 <body>
-<main>
-<nav aria-label="Trang trò chơi">
-<a href="https://github.com/usingbot/A-Cooking-Dad"><img src="media/banners/kettle.png" alt="">A Cooking Dad 3D</a>
-<a href="https://github.com/usingbot/A-Cooking-Dad/releases/latest">Bản mới nhất</a>
-</nav>
-<header>
-<div><small>CHƠI THỬ &nbsp; / &nbsp; 1.0.0</small><h1>Một sáng trên đảo</h1></div>
-<a class="download" href="https://github.com/usingbot/A-Cooking-Dad/releases/latest/download/A-Cooking-Dad-v1.0.0-Windows-x64.zip">↓ &nbsp; Tải game cho Windows x64</a>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol viewBox="0 0 24 24" id="out"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol viewBox="0 0 24 24" id="down"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol viewBox="0 0 24 24" id="arrow"><path d="m14 5 7 7-7 7M3 12h17"/></symbol>
+<symbol viewBox="0 0 24 24" id="close"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol viewBox="0 0 24 24" id="windows"><path fill="currentColor" stroke="none" d="M1 4 10 2.75V11.3H1Zm10.4-1.5L23 1v10.3H11.4ZM1 12.7h9v8.55L1 20Zm10.4 0H23V23l-11.6-1.5Z"/></symbol>
+<symbol viewBox="0 0 28 24" id="android"><path d="m6 2 3.6 6M22 2l-3.6 6" stroke-width="1.8"/><path stroke="none" fill-rule="evenodd" fill="currentColor" d="M.4 19.5a13.6 13.6 0 0 1 27.2 0ZM8 13a1.45 1.45 0 1 0 .01 0ZM20 13a1.45 1.45 0 1 0 .01 0Z"/></symbol>
+<symbol viewBox="0 0 36 36" id="star"><path d="M18 0Q20 16 36 18Q20 19 18 36Q16 20 0 18Q16 16 18 0" fill="currentColor" stroke="none"/></symbol>
+<symbol viewBox="0 0 360 300" id="leaf">
+<path d="M-10 2Q77-34 171 0L120 11 211 9Q248 22 273 53L205 36 284 66Q322 96 334 137Q285 97 238 90L199 63 214 86Q180 72 134 72L85 38 104 69Q32 74-10 36" fill="#68b665"/>
+<path d="M-4 9Q176 17 309 114Q178 36-4 19" fill="#3b995c"/>
+<path d="M-6 3Q97 23 158 110L98 74 174 134Q205 199 198 260Q176 212 141 182L120 133 124 173Q80 144 57 112L51 67 42 97Q0 71-6 3" fill="#389669"/>
+<path d="M1 7Q153 112 190 237Q144 122 0 24" fill="#177660"/>
+<path d="M-5 26Q32 72 36 141L18 110 36 169Q34 220 0 268" fill="#97cb67"/>
+</symbol>
+</defs></svg>
+<header class="wrap" id="top">
+<a class="brand" href="#top"><img src="media/android/kettle.svg" width="42" height="42" alt="">A Cooking Dad 3D</a>
+<nav id="links" aria-label="Điều hướng"><a href="#gameplay">Gameplay</a><a href="#anh">Thư viện ảnh</a><a href="#cai">Cách cài</a><a class="log" href="https://github.com/usingbot/A-Cooking-Dad/tree/main/devlogs">Nhật ký <svg><use href="#out"/></svg></a></nav>
+<button id="menu" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
 </header>
-<figure>
-<video controls playsinline preload="metadata" poster="media/banners/bua-toi.webp" aria-label="Video chơi thử A Cooking Dad 3D" src="media/banners/gameplay.mp4"></video>
-</figure>
-<footer>
+<main>
+<section class="intro" aria-label="Tải game" id="tai">
+<svg class="leaf" aria-hidden="true"><use href="#leaf"/></svg>
+<div class="wrap hero">
+<div class="copy">
+<h1 aria-label="A Cooking Dad 3D">
+<svg aria-hidden="true" class="hat" viewBox="0 0 110 104">
+ <path d="M28 90 22 62C-9 56 1 14 30 24 42-5 77 2 82 25 110 20 116 59 86 63L81 90Q54 98 28 90Z" fill="#fffefa" stroke="#123f41" stroke-width="5"/>
+ <path d="M28 76Q56 68 83 76M43 71 37 55M66 71 71 55" stroke="#124343" stroke-width="4"/>
+ <path d="M29 82Q57 76 81 81L80 88Q57 94 31 88Z" stroke="none" fill="#b5e4d6"/>
+</svg>
+<span class="first">A Cooking</span> <span class="dad">Dad</span> <span class="three">3D</span>
+<svg class="spark" aria-hidden="true"><use href="#star"/></svg><svg class="spark small" aria-hidden="true"><use href="#star"/></svg>
+</h1>
 <p>Sáng ra khơi, chiều về nhóm bếp.</p>
-<a href="https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.0.0/gameplay.mp4">Tải video MP4</a>
-</footer>
+<div class="downloads">
+<a class="cta pc" href="https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.0.0/A-Cooking-Dad-v1.0.0-Windows-x64.zip">
+<svg><use href="#windows"/></svg><span>Tải Windows<small>x64 · 85,3 MiB</small></span><svg><use href="#down"/></svg></a>
+<a class="cta phone" href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.0.0-dev.6/A-Cooking-Dad-3D-dev6-arm64-v8a-x86_64.apk">
+<svg><use href="#android"/></svg><span>Tải Android<small>APK · 102,4 MiB</small></span><svg><use href="#down"/></svg></a>
+</div>
+<div class="versions"><a href="https://github.com/usingbot/A-Cooking-Dad/releases/tag/v1.0.0">Windows 1.0.0</a><i></i><a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.0.0-dev.6">Android dev.6 · Bản thử</a></div>
+</div>
+<div class="postcard" id="gameplay">
+<div class="screen">
+<video controls playsinline preload="none" width="1280" height="720" poster="media/banners/vinh.webp" aria-label="Một sáng trên đảo, video gameplay" src="media/banners/gameplay.mp4"></video>
+<button id="play" hidden aria-label="Phát video gameplay Một sáng trên đảo"><span><svg viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M8 5q0-4 4-2l17 11q3 2 0 4L12 29q-4 2-4-2Z"/></svg></span></button>
+</div>
+<div class="caption"><span><svg viewBox="0 0 24 24"><rect x="2" y="5" width="13" height="14" rx="3"/><path d="M15 10 22 6v12l-7-4"/></svg>Một sáng trên đảo</span><a href="https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.0.0/gameplay.mp4" aria-label="Tải video gameplay MP4">MP4 <svg><use href="#down"/></svg></a></div>
+</div>
+</div>
+<svg class="waves" viewBox="0 0 1440 84" preserveAspectRatio="none" aria-hidden="true">
+<path fill="#a6e3cf" d="M0 42Q120 3 282 38T605 35T940 41T1250 30Q1347 5 1440 26V84H0Z"/>
+<path fill="#27b8ad" d="M0 51Q151 10 315 49T624 48T940 48T1241 42Q1350 12 1440 39V84H0Z"/>
+<path fill="#0a7474" d="M0 55Q137 37 300 60T622 58T903 58T1221 56Q1330 24 1440 49V84H0Z"/>
+</svg>
+</section>
+<section id="anh" aria-labelledby="album">
+<div class="wrap">
+<div class="row"><h2 id="album">Chuyện trên đảo</h2><div class="arrows"><button id="prev" aria-label="Ảnh trước"><svg class="back"><use href="#arrow"/></svg></button><button id="next" aria-label="Ảnh sau"><svg><use href="#arrow"/></svg></button></div></div>
+<div class="filters" role="group" aria-label="Lọc ảnh gameplay"></div>
+<div class="rail" tabindex="0" role="region" aria-label="Thư viện ảnh. Chọn ảnh để phóng lớn."></div>
+<div class="meter"><div><span></span></div><output id="count"></output></div>
+<noscript><p><a href="https://github.com/usingbot/A-Cooking-Dad#readme">Xem ảnh gameplay</a></p></noscript>
+</div>
+</section>
+<section class="wrap guide" id="cai">
+<img alt="Căn bếp ngoài trời dưới bóng dừa" loading="lazy" src="media/cooking/bep.webp" width="960" height="540">
+<div>
+<h2>Bữa đầu tiên</h2>
+<p>Chọn <b>Đảo Dừa</b>, nhặt một trái dừa rồi mang đến thớt. Uống hết ly nước dừa và ra bến cờ đỏ gặp Serika để nhận bè.</p>
+<details><summary><svg><use href="#windows"/></svg>Cài trên Windows x64</summary><p>Giải nén toàn bộ tệp ZIP vào thư mục mới. Giữ các tệp đi kèm bên cạnh <b>A Cooking Dad.exe</b> rồi mở game. Dùng <b>W A S D</b> để di chuyển và <b>E</b> để nhặt đồ.</p><a href="https://github.com/usingbot/A-Cooking-Dad/blob/main/docs/Getting-Started.md">Hướng dẫn chơi trên PC ↗</a></details>
+<details><summary><svg><use href="#android"/></svg>Cài trên Android</summary><p>Bản chơi thử dành cho Android 7 trở lên, ARM64 hoặc x86_64 có OpenGL ES 3. Mở tệp APK đã tải và chọn cài đặt. Nếu cập nhật bản thử cùng chữ ký, cài đè để giữ mốc lưu.</p><p>Cầm ngang máy. Dùng cần trái để đi, chạm nút vàng để tương tác. Trong <b>Tạm dừng</b>, mở <b>Bố trí nút</b> để chỉnh vị trí và kích thước, hoặc <b>Đồ họa</b> để đổi độ nét. Lần đầu vào đảo có thể mất vài phút.</p><a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.0.0-dev.6">Thông tin bản thử ↗</a></details>
+</div>
+</section>
 </main>
+<footer class="wrap"><a class="brand" href="#top"><img src="media/android/kettle.svg" alt="" width="36" height="36">A Cooking Dad 3D</a><a href="https://github.com/usingbot/A-Cooking-Dad">GitHub <svg><use href="#out"/></svg></a><a href="#tai">Về đầu trang ↑</a></footer>
+<dialog aria-labelledby="title"><div class="bar"><strong id="title"></strong><button id="exit" aria-label="Đóng ảnh"><svg><use href="#close"/></svg></button></div><img id="full" alt=""><div class="bar"><button id="older" aria-label="Ảnh trước"><svg class="back"><use href="#arrow"/></svg></button><span id="pos" aria-live="polite"></span><button id="newer" aria-label="Ảnh sau"><svg><use href="#arrow"/></svg></button></div></dialog>
 </body>
 </html>

@@ -12,7 +12,9 @@
   <img src="media/banners/testing.png" height="23" alt="Đã phát hành">
 </p>
 <p align="center">
-  <a href="https://usingbot.github.io/A-Cooking-Dad/"><strong>▶ Xem gameplay</strong></a> ·
+  <a href="https://usingbot.github.io/A-Cooking-Dad/"><strong>Trang tải Windows và Android</strong></a> ·
+  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.0.0-dev.6">Android dev.6</a> ·
+  <a href="https://usingbot.github.io/A-Cooking-Dad/#gameplay"><strong>▶ Xem gameplay</strong></a> ·
   <a href="docs/Getting-Started.md">Cách chơi</a> ·
   <a href="https://github.com/usingbot/A-Cooking-Dad/releases/latest">Bản mới nhất</a>
 </p>
