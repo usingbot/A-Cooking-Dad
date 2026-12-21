@@ -4,20 +4,22 @@
 <p align="center"><strong>Sáng ra khơi, chiều về nhóm bếp.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/usingbot/A-Cooking-Dad/releases/latest/download/A-Cooking-Dad-v1.0.0-Windows-x64.zip"><img src="media/banners/latest.png" width="332" alt="DOWNLOAD LATEST VERSION · Tải game cho Windows"></a>
-</p>
-<p align="center">
-  <img src="media/banners/build.png" height="23" alt="1.0.0">
-  <img src="media/banners/platform.png" height="23" alt="Windows x64">
-  <img src="media/banners/testing.png" height="23" alt="Đã phát hành">
+  <a href="https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.3.0/A-Cooking-Dad-v1.3.0-Windows-x64.zip"><strong>⬇ Tải Windows 1.3.0 · ZIP x64</strong></a> ·
+  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.27/A-Cooking-Dad-3D-dev27-arm64-v8a-x86_64.apk"><strong>⬇ Tải Android dev.27 · APK 64 bit</strong></a>
 </p>
 <p align="center">
   <a href="https://usingbot.github.io/A-Cooking-Dad/"><strong>Trang tải Windows và Android</strong></a> ·
-  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.0.0-dev.8">Android dev.8</a> ·
+  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.27">Bản thử Android</a> ·
   <a href="https://usingbot.github.io/A-Cooking-Dad/#gameplay"><strong>▶ Xem gameplay</strong></a> ·
   <a href="docs/Getting-Started.md">Cách chơi</a> ·
   <a href="https://github.com/usingbot/A-Cooking-Dad/releases/latest">Bản mới nhất</a>
 </p>
+
+## Mới trong 1.3.0 · Bữa cơm trước chuyến biển
+
+Con cá vừa kéo lên đáng bao nhiêu xu? Xem giá trên thẻ cá, rồi quyết định đem bán hay nướng cùng cà rốt. Nếu đã bán, bạn vẫn có thể gặp lại loài ấy trong **Thủy cung** bên phải bếp Đảo Dừa.
+
+[Vào bếp với Bố](devlogs/DevLog-18.md) · [Thay đổi từ lần cập nhật trước](CHANGELOG.md) · [Cách giữ ván cũ](docs/FAQ.md)
 
 ## Một trái dừa, một chiếc bè
 
@@ -94,7 +96,7 @@ Trên bãi cát Đảo Dừa có một trái dừa vừa rụng. Nhặt lên, ma
 
 ## Khi phao giật
 
-Ở bờ biển, thử một cú ném ngắn. Khi phao giật, bấm chuột trái rồi giữ hoặc thả để ô xanh bám theo cá. Nhấn **0** để mở sổ với **80 loài** cho bạn tìm dần.
+Ở bờ biển, thử một cú ném ngắn. Khi phao giật, bấm chuột trái rồi giữ hoặc thả để ô xanh bám theo cá. Nhấn **0** để mở sổ với **128 loài** cho bạn tìm dần.
 
 <p align="center">
   <img src="media/fishing/bien.webp" width="49%" alt="Bố thả phao bên bờ biển">
@@ -118,7 +120,9 @@ Chừa một quả chuối để trồng cạnh nhà. Trong lúc chờ cây lớ
 
 ## Tải và cài đặt
 
-1. **[Tải game cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/latest/download/A-Cooking-Dad-v1.0.0-Windows-x64.zip)**. Nếu đã có ván cũ, hãy [sao lưu trước khi đổi bản](docs/FAQ.md).
+### Windows
+
+1. **[Tải game cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.3.0/A-Cooking-Dad-v1.3.0-Windows-x64.zip)**. Nếu đã có ván cũ, hãy [sao lưu trước khi đổi bản](docs/FAQ.md).
 2. Giải nén **toàn bộ ZIP** vào thư mục mới. Giữ các tệp đi kèm cạnh game.
 3. Mở **A Cooking Dad.exe** rồi nhấn **1** để đến Đảo Dừa.
 
@@ -126,18 +130,25 @@ Chừa một quả chuối để trồng cạnh nhà. Trong lúc chờ cây lớ
 
 [Bắt đầu chơi](docs/Getting-Started.md) · [Bàn phím và chuột](docs/Controls.md) · [Câu hỏi thường gặp](docs/FAQ.md) · [Bản mới nhất và SHA-256](https://github.com/usingbot/A-Cooking-Dad/releases/latest)
 
-## Cấu hình hệ thống
+### Android
 
-Game dùng **Windows 64 bit**, bàn phím và chuột. Máy đã thử dùng Intel Core i7-3770 và NVIDIA GeForce GTX 750 Ti ở 1280 × 720 và 1920 × 1080. Nhóm chưa xác định cấu hình tối thiểu hay khuyến nghị. [Xem ghi chú hiệu năng](CHANGELOG.md)
+[Tải APK dev.27](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.27/A-Cooking-Dad-3D-dev27-arm64-v8a-x86_64.apk) cho Android 7 trở lên, ARM64 hoặc x86_64 có OpenGL ES 3. Nếu đã chơi dev.8, lưu trong game, giữ ứng dụng và mở APK mới để cập nhật. Dừng cài đặt nếu máy báo khác chữ ký.
+
+Chơi ngang màn hình. Dùng cần trái để đi và chạm nút vàng để tương tác. Lần đầu vào đảo có thể mất vài phút. Khi cài mới, game chọn **Cân bằng** trên điện thoại và **Hiệu năng** trên máy ảo. Đổi mức trong **Tạm dừng → Đồ họa**. Xem [thông tin bản thử Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.27).
+
+## Cấu hình Windows
+
+Game dùng **Windows 64 bit**, bàn phím và chuột. Nhóm chưa xác định cấu hình tối thiểu hay khuyến nghị. Nếu thấy chậm, hãy ghi lại tên đảo và [gửi thông tin về máy đang chơi](docs/FAQ.md).
 
 ## Nhật ký phát triển
 
 ![Đảo Đá Lửa về đêm](media/islands/dem.webp)
 
-**[13 · Road to 1.0](devlogs/DevLog-13.md)** · 20/12/2026 · [Các thay đổi của bản 1.0.0](CHANGELOG.md)
+**[18 · Bữa cơm trước chuyến biển](devlogs/DevLog-18.md)** · [Lịch sử cập nhật](CHANGELOG.md)
 
 | Chặng | Nhật ký |
 |---|---|
+| Hành trình đầu tiên | [13 · Road to 1.0](devlogs/DevLog-13.md) |
 | Miệng núi lửa | [12 · Quần đảo Núi Lửa](devlogs/DevLog-12.md) · [11 · Tropical Reborn](devlogs/DevLog-11.md) · [10 · Vịnh Chuối Cong](devlogs/DevLog-10.md) |
 | Bạn đồng hành | [09 · Một vòng bảy đảo](devlogs/DevLog-09.md) · [08 · Từ chuyến đi biển đến bữa cơm](devlogs/DevLog-08.md) · [07 · Về lại căn bếp](devlogs/DevLog-07.md) |
 | Đồi cà phê | [06 · Bếp và bến đảo](devlogs/DevLog-06.md) · [05 · Quần đảo Cà Phê](devlogs/DevLog-05.md) · [04 · Cần câu và sổ tay gia đình](devlogs/DevLog-04.md) |

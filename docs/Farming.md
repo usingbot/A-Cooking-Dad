@@ -15,7 +15,9 @@
 
 ### Cây ngừng lớn giữa chừng
 
-Kiểm tra nước trước. Với luống tự dựng, mỗi lần tưới thêm **24 giây** ẩm. Cây cạn nước sẽ chờ bạn tưới tiếp. Duy trì độ ẩm giúp giữ điểm chăm sóc. Nếu các luống gần nhau cùng cần nước, chọn tưới nhiều luống một lượt. Mỗi luống dùng một phần nước trong túi.
+Kiểm tra nước trước. Bình thường mỗi lần tưới thêm **24 giây** ẩm. Cây cạn nước sẽ chờ bạn tưới tiếp. Nếu nhiều luống gần nhau cùng cần nước, chọn **Kéo xô tưới** rồi kéo qua các luống hoặc chạm từng ô. Xem nguồn nước và số phần cần dùng trước khi xác nhận. Mỗi luống cần một phần, kể cả khi bạn kéo qua cùng luống hai lần.
+
+**Phủ xơ dừa** giúp lần tưới kế tiếp giữ ẩm **36 giây**. Nếu có vụn cá, bạn có thể ủ thành phân rồi chọn **Bón phân** để cây lớn nhanh hơn 25% khi đủ ẩm. Mỗi vụ chỉ chọn một cách. Trên Đảo Củ Cải, một lần tưới thường đã đủ cho cà rốt.
 
 Để dễ chăm vườn, dùng **B** dựng **Giếng** với một gỗ và hai đá. Mỗi lần múc nhận tối đa ba phần nước, tùy lượng còn lại trong giếng.
 

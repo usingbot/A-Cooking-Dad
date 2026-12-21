@@ -1,12 +1,12 @@
 # Sau chuyến ra khơi đầu tiên
 
-[Trang chính](README.md) · [Bản 1.0.0](CHANGELOG.md) · [Đọc Dev Log 13](devlogs/DevLog-13.md)
+[Trang chính](README.md) · [Bản 1.3.0](CHANGELOG.md) · [Đọc Dev Log 18](devlogs/DevLog-18.md)
 
 ![Bố và Cú Mơ ngắm biển ở Đảo Cà Phê](media/screenshots/hien.webp)
 
 ## Điều chúng mình đang theo dõi
 
-Sau bản **1.0.0**, những chuyến đi của bạn sẽ giúp chúng mình tìm ra chỗ cần sửa trước. Đây là những câu hỏi còn mở.
+Sau bản **1.3.0**, những chuyến đi của bạn sẽ giúp chúng mình tìm ra chỗ cần sửa trước. Đây là những câu hỏi còn mở.
 
 | Trong chuyến đi | Điều bạn có thể kể lại |
 |---|---|

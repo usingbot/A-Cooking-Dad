@@ -29,7 +29,15 @@ Nếu dấu cá lượn gần mép, nhả hoặc thu một nhịp ngắn để �
 
 Nếu thấy **Chờ nhận**, hãy xếp chỗ cho cá trước lượt quăng tiếp theo. Đọc các lựa chọn trong bảng để biết chỗ nào còn nhận được cá. Khi muốn giữ con vừa câu, kiểm tra kỹ trước khi chọn bán hoặc thả.
 
-Sổ cá có **80 loài**. Hãy thử đổi bến, câu lúc trời tối rồi quay lại khi trời nắng. Một số màu cá chỉ xuất hiện vào thời điểm nhất định.
+Sổ cá có **128 loài**. Hãy thử đổi bến, câu lúc trời tối rồi quay lại khi trời nắng. Một số màu cá chỉ xuất hiện vào thời điểm nhất định.
+
+## Xem lại cá sau khi bán
+
+Tới mái vòm kính bên phải bếp Đảo Dừa hoặc chọn **Chợ nổi → Thủy cung**. Ba sảnh trưng bày những loài đã câu được, kể cả khi bạn đã bán hoặc nướng cá. Lần sau câu được con nặng hơn, mẫu trưng bày sẽ cập nhật theo kỷ lục mới.
+
+Muốn nuôi chính con vừa bắt? Chọn cá trong túi rồi mở **Bể cá** trước khi đem bán hoặc nấu. Đây là nơi bạn có thể rắc thức ăn, lau kính và chụp bưu thiếp.
+
+Trên Windows, nhấn **F** để mở Chợ nổi. Trên Android, chạm **… → Chợ và bể cá**.
 
 ## Lên vành núi Đá Lửa
 

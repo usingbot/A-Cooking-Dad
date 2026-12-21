@@ -15,6 +15,12 @@ Nhấn **F4** để mở **Sổ công thức**. Chọn một món và xem nguyê
 
 **Thử gỏi cuốn ở Đảo Củ Cải.** Mang một củ cà rốt đến bến và chọn **Gỏi cuốn miệt vườn**. Chủ vườn đã chuẩn bị bánh tráng, bún, rau thơm và trứng. Làm ướt bánh tráng, đặt nhân, gập hai mép rồi cuốn và chấm. Khi tự làm ở bếp dã ngoại, bạn cần mang gạo, cà rốt, lá thơm và trứng.
 
+## Nướng cá trên than
+
+Mang cá trong túi Bố đến bếp, chọn **Cá nướng than** rồi xem khối lượng và giá bán trước khi quyết định. Nếu có rau, chọn **Thêm 1 cà rốt**. Chờ than hồng, đặt cá lên vỉ, lật khi mặt dưới vàng và gạt cà rốt ra rìa khi vừa chín tới. Nếu cá chín trước, nhấc cá khỏi lửa trong lúc chờ rau.
+
+Thích vị cay ngọt? Chọn **Mật ong và ớt lửa** rồi quét mật sau khi lật cá. Với cá nướng thường đã chín, bạn có thể chọn **Hun khói**. [Xem cách dùng từng món trong chuyến đi tiếp theo](../devlogs/DevLog-18.md).
+
 ## Ba mẹo cho bữa cơm ở Đảo Dừa
 
 ![Nấm đã lên thớt, cạnh nồi và lọ muối](../media/cooking/nam.webp)

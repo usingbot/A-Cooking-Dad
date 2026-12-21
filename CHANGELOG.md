@@ -1,10 +1,47 @@
 # Những thay đổi trên đảo
 
-[Trang chính](README.md) · [Lần đầu chơi](docs/Getting-Started.md) · [Nhật ký phát triển](devlogs/DevLog-13.md)
+[Trang chính](README.md) · [Lần đầu chơi](docs/Getting-Started.md) · [Nhật ký phát triển](devlogs/DevLog-18.md)
+
+## 1.3.0 · Bữa cơm trước chuyến biển
+
+[Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/tag/v1.3.0) · [Android dev.27](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.27) · [Giữ ván đang chơi](docs/FAQ.md)
+
+### Thử trong chuyến đi đầu tiên
+
+- Xem số củ có thể thu ngay khi đến gần luống. Tưới nhiều luống bằng một nét kéo, giữ ẩm bằng xơ dừa hoặc dùng vụn cá ủ phân.
+- Thanh trượt khi kéo cá di chuyển chậm hơn 30%. Lắng nghe tiếng thu dây và tiếng cá quẫy lúc lên bờ.
+- Thẻ cá vừa câu cho biết giá bán tươi. Chọn đúng con muốn nướng, thêm cà rốt hoặc quét mật ớt sau khi lật. Với cá nướng thường đã chín, thử hun khói.
+- Ăn trước khi thả câu hoặc chèo nhanh để tận dụng tác dụng của từng món. Bạn cũng có thể mời người ở bến và nghe họ nhận xét. [Đọc công thức và cách dùng món](devlogs/DevLog-18.md).
+
+### Nếu bạn quay lại từ 1.0.0
+
+Sổ cá có thêm 48 loài, nâng tổng số lên 128. Hãy ghé bốn vùng biển quanh Đảo Cà Phê, Đảo Rừng, Đá Lửa và Đảo Băng để tìm cá đầu đàn. Ghé Chợ nổi để xem cần mới hoặc mở thẻ cá trong túi để chọn con muốn nuôi trong bể nhà.
+
+Mái vòm kính bên phải bếp Đảo Dừa dẫn tới ba sảnh Thủy cung. Sau khi bán, thả hoặc nấu cá, bạn vẫn có thể xem lại loài vừa câu. Chọn một loài để xem kỷ lục, ghim tối đa ba loài mỗi sảnh hoặc tự trang trí đáy bể.
+
+Trên Android, đây là bản chơi thử. Lần đầu vào đảo có thể mất vài phút. Nếu thấy chậm, thử **Tạm dừng → Đồ họa → Hiệu năng**. Nhóm chưa đo trên điện thoại ARM64 thật.
+
+<details>
+<summary>Dung lượng và mã kiểm tra tệp tải về</summary>
+
+**Windows x64 · ZIP** · 100.920.628 byte · [Tải mã SHA-256](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.3.0/A-Cooking-Dad-v1.3.0-Windows-x64.zip.sha256)
+
+`9708214ecba66231929eb469395f19cd0eab74c8b9ff42a911f63acf09778f55`
+
+**Android dev.27 · APK** · 115.482.120 byte · [Tải mã SHA-256](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.27/SHA256.txt)
+
+`a3b122021c41126092751eed34e9373d41bda5f19424609e4d83b24c1f4daa4c`
+
+</details>
+
+## Các bản Android trước
+
+- [dev.8](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.0.0-dev.8) bắt đầu tải đảo từ màn hình chọn hành trình và giảm số lần vẽ lại giao diện.
+- [dev.6](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.0.0-dev.6) cho phép chỉnh vị trí, kích cỡ và độ rõ của nút cảm ứng.
 
 ## 1.0.0 · Road to 1.0
 
-**20/12/2026** · Windows x64 · [Tải game](https://github.com/usingbot/A-Cooking-Dad/releases/latest/download/A-Cooking-Dad-v1.0.0-Windows-x64.zip) · [Bản mới nhất và SHA-256](https://github.com/usingbot/A-Cooking-Dad/releases/latest)
+**20/12/2026** · Windows x64 · [Tải bản 1.0.0](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.0.0/A-Cooking-Dad-v1.0.0-Windows-x64.zip) · [Ghi chú và SHA-256 của bản 1.0.0](https://github.com/usingbot/A-Cooking-Dad/releases/tag/v1.0.0)
 
 ![Bố mang đĩa gỏi cuốn ra bãi cát](media/banners/bua-toi.webp)
 
@@ -57,4 +94,4 @@ Nếu gặp lại, hãy ghi tên đảo, thời gian đã chơi và việc vừa
 - [Vịnh Chuối Cong](devlogs/DevLog-10.md) kể về Mít và Bếp Lá.
 - [Bữa trưa đầu tiên](devlogs/DevLog-01.md) mở đầu hành trình.
 
-[Xem lộ trình sau 1.0.0](ROADMAP.md)
+[Xem lộ trình](ROADMAP.md)

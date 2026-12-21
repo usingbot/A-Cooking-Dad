@@ -6,7 +6,13 @@
 
 ### Tôi mở tệp nào trên Windows?
 
-Chọn [gói game dành cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/latest/download/A-Cooking-Dad-v1.0.0-Windows-x64.zip). Giải nén toàn bộ ZIP rồi mở **A Cooking Dad.exe**. Giữ các tệp đi kèm trong cùng thư mục và giữ nguyên tên. Bạn có thể chơi ngay từ thư mục vừa giải nén.
+Chọn [gói game dành cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.3.0/A-Cooking-Dad-v1.3.0-Windows-x64.zip). Giải nén toàn bộ ZIP rồi mở **A Cooking Dad.exe**. Giữ các tệp đi kèm trong cùng thư mục và giữ nguyên tên. Bạn có thể chơi ngay từ thư mục vừa giải nén.
+
+Nếu bạn chạy **ChoiThu.cmd**, game dùng hồ sơ thử trong **HoSoThu** cạnh chương trình. Hãy mở **A Cooking Dad.exe** để xem lại mốc của hồ sơ Windows chính.
+
+### Làm sao cập nhật Android từ dev.8?
+
+Lưu mốc rồi thoát game. Giữ ứng dụng cũ trên máy, tải [bản thử dev.27](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.27), mở APK và chọn **Cập nhật**. Nếu máy báo khác chữ ký, dừng cài đặt. Gỡ ứng dụng có thể xóa dữ liệu chơi.
 
 ### Tôi đã chơi ở Đảo Dừa. Vì sao sang Đá Lửa lại thấy túi khác?
 

@@ -24,6 +24,20 @@ Các phím dưới đây dùng thiết lập ban đầu. Một số phím đổi
 | **Shift + F7** | Mở sổ bạn thú để xem các bạn đã gặp và chọn đội đi cùng. |
 | **U** | Mở vòng tương tác với bạn thú. Khi có hai bạn, bấm vào chân dung để chọn đúng bạn. |
 
+## Trong Thủy cung
+
+Nhấp mái vòm kính bên phải bếp Đảo Dừa để vào. Di chuyển bằng **W A S D** hoặc phím mũi tên.
+
+| Phím | Thao tác |
+| --- | --- |
+| **1**, **2**, **3** | Đến Rạn Thiên Đường, Vực Đá Lửa hoặc Miền Cực Quang. |
+| **B** | Mở bộ sưu tập để xem và ghim cá. |
+| **T** | Trang trí đáy bể. Nhấn **R** để xoay, **Enter** để đặt và **Z** để hoàn tác. Chọn **Lưu** trước khi rời đi. |
+| **C** | Chăm cá trong bể nhà. |
+| Chuột phải và con lăn | Giữ để ngắm, cuộn để đổi độ phóng đại. |
+| **Tab**, **P** | Ẩn nút và chụp ảnh. |
+| **Esc** | Đóng từng bảng rồi về đảo. |
+
 ## Khi cầm lái
 
 | Phím | Thao tác |
