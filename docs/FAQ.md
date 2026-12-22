@@ -10,9 +10,9 @@ Chọn [gói game dành cho Windows x64](https://github.com/usingbot/A-Cooking-D
 
 Nếu bạn chạy **ChoiThu.cmd**, game dùng hồ sơ thử trong **HoSoThu** cạnh chương trình. Hãy mở **A Cooking Dad.exe** để xem lại mốc của hồ sơ Windows chính.
 
-### Làm sao cập nhật Android từ dev.8?
+### Làm sao cập nhật Android từ dev.27?
 
-Lưu mốc rồi thoát game. Giữ ứng dụng cũ trên máy, tải [bản thử dev.27](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.27), mở APK và chọn **Cập nhật**. Nếu máy báo khác chữ ký, dừng cài đặt. Gỡ ứng dụng có thể xóa dữ liệu chơi.
+Lưu mốc rồi thoát game. Giữ ứng dụng cũ trên máy, tải [bản thử dev.28](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.28), mở APK và chọn **Cập nhật**. Nếu máy báo khác chữ ký, dừng cài đặt. Gỡ ứng dụng có thể xóa dữ liệu chơi.
 
 ### Tôi đã chơi ở Đảo Dừa. Vì sao sang Đá Lửa lại thấy túi khác?
 

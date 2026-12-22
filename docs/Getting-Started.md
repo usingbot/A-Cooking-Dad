@@ -1,6 +1,6 @@
 # Chuyến biển đầu tiên
 
-[Trang chính](../README.md) · [Tải game cho Windows](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.3.0/A-Cooking-Dad-v1.3.0-Windows-x64.zip) · [Bản thử Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.27) · [Xem video chơi thử](https://usingbot.github.io/A-Cooking-Dad/)
+[Trang chính](../README.md) · [Tải game cho Windows](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.3.0/A-Cooking-Dad-v1.3.0-Windows-x64.zip) · [Bản thử Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.28) · [Xem video chơi thử](https://usingbot.github.io/A-Cooking-Dad/)
 
 Chọn **Đảo Dừa** để bắt đầu từ bãi cát. Chỉ cần làm xong một ly nước dừa là bạn có thể nhận bè riêng. Cứ để dành chuyện câu cá và đổi vé cho lúc muốn thử tàu khách.
 

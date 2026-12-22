@@ -5,15 +5,19 @@
 
 <p align="center">
   <a href="https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.3.0/A-Cooking-Dad-v1.3.0-Windows-x64.zip"><strong>⬇ Tải Windows 1.3.0 · ZIP x64</strong></a> ·
-  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.27/A-Cooking-Dad-3D-dev27-arm64-v8a-x86_64.apk"><strong>⬇ Tải Android dev.27 · APK 64 bit</strong></a>
+  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.28/A-Cooking-Dad-3D-dev28-arm64-v8a-x86_64.apk"><strong>⬇ Tải Android dev.28 · APK 64 bit</strong></a>
 </p>
 <p align="center">
   <a href="https://usingbot.github.io/A-Cooking-Dad/"><strong>Trang tải Windows và Android</strong></a> ·
-  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.27">Bản thử Android</a> ·
+  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.28">Bản thử Android</a> ·
   <a href="https://usingbot.github.io/A-Cooking-Dad/#gameplay"><strong>▶ Xem gameplay</strong></a> ·
   <a href="docs/Getting-Started.md">Cách chơi</a> ·
   <a href="https://github.com/usingbot/A-Cooking-Dad/releases/latest">Bản mới nhất</a>
 </p>
+
+## Android dev.28 · Ra khơi bằng hai ngón
+
+Giữ căng buồm khi đổi làn, vừa chạy vừa đỡ bóng và phanh khi trượt khay ở Bến An. [Xem cách điều khiển trên Android](devlogs/DevLog-19.md).
 
 ## Mới trong 1.3.0 · Bữa cơm trước chuyến biển
 
@@ -132,9 +136,9 @@ Chừa một quả chuối để trồng cạnh nhà. Trong lúc chờ cây lớ
 
 ### Android
 
-[Tải APK dev.27](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.27/A-Cooking-Dad-3D-dev27-arm64-v8a-x86_64.apk) cho Android 7 trở lên, ARM64 hoặc x86_64 có OpenGL ES 3. Nếu đã chơi dev.8, lưu trong game, giữ ứng dụng và mở APK mới để cập nhật. Dừng cài đặt nếu máy báo khác chữ ký.
+[Tải APK dev.28](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.28/A-Cooking-Dad-3D-dev28-arm64-v8a-x86_64.apk) cho Android 7 trở lên, ARM64 hoặc x86_64 có OpenGL ES 3. Nếu đã chơi dev.27, lưu trong game, giữ ứng dụng và mở APK mới để cập nhật. Dừng cài đặt nếu máy báo khác chữ ký.
 
-Chơi ngang màn hình. Dùng cần trái để đi và chạm nút vàng để tương tác. Lần đầu vào đảo có thể mất vài phút. Khi cài mới, game chọn **Cân bằng** trên điện thoại và **Hiệu năng** trên máy ảo. Đổi mức trong **Tạm dừng → Đồ họa**. Xem [thông tin bản thử Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.27).
+Chơi ngang màn hình. Dùng cần trái để đi và chạm nút vàng để tương tác. Lần đầu vào đảo có thể mất vài phút. Khi cài mới, game chọn **Cân bằng** trên điện thoại và **Hiệu năng** trên máy ảo. Đổi mức trong **Tạm dừng → Đồ họa**. Xem [thông tin bản thử Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.28).
 
 ## Cấu hình Windows
 
@@ -144,7 +148,7 @@ Game dùng **Windows 64 bit**, bàn phím và chuột. Nhóm chưa xác định 
 
 ![Đảo Đá Lửa về đêm](media/islands/dem.webp)
 
-**[18 · Bữa cơm trước chuyến biển](devlogs/DevLog-18.md)** · [Lịch sử cập nhật](CHANGELOG.md)
+**[19 · Ra khơi bằng hai ngón](devlogs/DevLog-19.md)** · [18 · Bữa cơm trước chuyến biển](devlogs/DevLog-18.md) · [Lịch sử cập nhật](CHANGELOG.md)
 
 | Chặng | Nhật ký |
 |---|---|

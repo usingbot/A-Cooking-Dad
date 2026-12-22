@@ -1,6 +1,17 @@
 # Những thay đổi trên đảo
 
-[Trang chính](README.md) · [Lần đầu chơi](docs/Getting-Started.md) · [Nhật ký phát triển](devlogs/DevLog-18.md)
+[Trang chính](README.md) · [Lần đầu chơi](docs/Getting-Started.md) · [Nhật ký phát triển](devlogs/DevLog-19.md)
+
+## Android 1.3.0-dev.28 · Ra khơi bằng hai ngón
+
+[Android dev.28](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.28) · [Hướng dẫn cảm ứng](devlogs/DevLog-19.md) · [SHA-256](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.28/SHA256.txt)
+
+- Dùng đồng thời cần hướng và nút hành động khi đi bè, chơi bóng chuyền hoặc chở khay lạnh.
+- Kéo để ngắm câu và đưa cần về tâm để hủy. Nhấn giữ thanh đồ để mở danh sách dụng cụ.
+- Khi quay lại bếp sau khi chuyển ứng dụng, chạm Tiếp tục một lần để nấu tiếp.
+- Giữ nguyên Đảo Băng, Bến An và bản Windows 1.3.0.
+
+APK · 115.618.471 byte · `be82163b2c8785e68a83f8ef32481960414753d01c4d4b5ac13332fcacb96779`
 
 ## 1.3.0 · Bữa cơm trước chuyến biển
 
