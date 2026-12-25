@@ -29,7 +29,7 @@ Nếu dấu cá lượn gần mép, nhả hoặc thu một nhịp ngắn để �
 
 Nếu thấy **Chờ nhận**, hãy xếp chỗ cho cá trước lượt quăng tiếp theo. Đọc các lựa chọn trong bảng để biết chỗ nào còn nhận được cá. Khi muốn giữ con vừa câu, kiểm tra kỹ trước khi chọn bán hoặc thả.
 
-Sổ cá có **128 loài**. Hãy thử đổi bến, câu lúc trời tối rồi quay lại khi trời nắng. Một số màu cá chỉ xuất hiện vào thời điểm nhất định.
+Sổ cá có **148 loài**. Hãy thử đổi bến, câu lúc trời tối rồi quay lại khi trời nắng. Một số màu cá chỉ xuất hiện vào thời điểm nhất định.
 
 ## Xem lại cá sau khi bán
 
@@ -43,13 +43,24 @@ Trên Windows, nhấn **F** để mở Chợ nổi. Trên Android, chạm **… 
 
 ![Câu ngay trên miệng Đá Lửa](../media/fishing/ho.webp)
 
-Chọn thẻ **3** để thử riêng hoặc tự lái bè về phía tây từ Đảo Dừa. Từ bến Đá Lửa, gặp Mica ở lều phía trên. Đi qua quầy Hồng tới thang đá, băng qua cầu trên thác dung nham rồi rẽ lên vành hồ. Có thể ghim từng điểm qua **G → Dạo đảo**.
+Tự lái bè về phía tây từ Đảo Dừa. Từ bến Đá Lửa, gặp Mica ở lều phía trên. Đi qua quầy Hồng tới thang đá, băng qua cầu trên thác dung nham rồi rẽ lên vành hồ. Có thể ghim từng điểm qua **G → Dạo đảo**.
 
 - **Nhiệt dây.** Khi vòng nhiệt đỏ, thả chuột một nhịp để dây nguội rồi tiếp tục kéo. Ghé **Suối Mây** ngâm chân để dây nguội nhanh hơn.
 - **Phun trào.** Bước khỏi vùng đá sắp rơi, chờ đá chạm đất rồi ném đón đầu xoáy vàng. Chuẩn bị cho ba nhịp kéo liên tiếp. Nếu lỡ một đợt, bạn có thể thử ở vòng sau.
 - **Khi hồ nguội.** Tìm opal và thử câu sau mưa tro. Một vòng kéo dài 144 giây chơi.
 - **Mồi sen.** Gặp Mica và nhấn **E** lần thứ hai để mở xưởng. Một sen, một gỗ hắc diện và một opal đổi được ba lượt mồi. Với mỗi lượt câu thường trên hồ, mồi giúp chọn con hiếm hơn trong hai con.
 - **Dây cách nhiệt.** Mang một bông tro và một tre tinh thể tới trạm ở **Rừng Lưu Ly** để bện dây.
+
+## Lò rèn dưới chân núi
+
+![Bố gõ búa lên cần câu bên lò rèn](../media/dev19/lo-ren.webp)
+
+Quanh chân núi có bốn chỗ câu: **Bờ đá ấm**, **Suối nhiệt**, **Miệng hang** và **Hồ sâu**. Sơ chế cá Hiếm, Đặc biệt hoặc đầu đàn để nhận tinh thể rồi mang tới lò rèn ở mũi bắc.
+
+- **Nâng sao.** Mỗi sao tăng tốc độ dụ, ô kéo, độ ổn định và sức tải, tối đa năm sao. Nếu trượt, cần, sao, tiền và tinh thể quý vẫn còn.
+- **Khắc phép.** Chọn Dây Êm, Hãm Sóng, Nút Cứu Dây hoặc Vảy Nguội.
+
+Sao và phép giúp kéo cá dễ hơn, không làm cá hiếm xuất hiện nhiều hơn. Muốn gặp loài hiếm, hãy chọn đúng chỗ, đúng giờ và đúng mồi.
 
 Trước khi lưu bằng **F6**, hãy thu dây, xử lý cá đang chờ và đóng bảng đang mở.
 

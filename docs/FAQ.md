@@ -6,27 +6,31 @@
 
 ### Tôi mở tệp nào trên Windows?
 
-Chọn [gói game dành cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.3.0/A-Cooking-Dad-v1.3.0-Windows-x64.zip). Giải nén toàn bộ ZIP rồi mở **A Cooking Dad.exe**. Giữ các tệp đi kèm trong cùng thư mục và giữ nguyên tên. Bạn có thể chơi ngay từ thư mục vừa giải nén.
+Chọn [gói game dành cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.4.0/A-Cooking-Dad-v1.4.0-Windows-x64.zip). Giải nén toàn bộ ZIP rồi mở **A Cooking Dad.exe**. Giữ các tệp đi kèm trong cùng thư mục và giữ nguyên tên. Bạn có thể chơi ngay từ thư mục vừa giải nén.
 
 Nếu bạn chạy **ChoiThu.cmd**, game dùng hồ sơ thử trong **HoSoThu** cạnh chương trình. Hãy mở **A Cooking Dad.exe** để xem lại mốc của hồ sơ Windows chính.
 
-### Làm sao cập nhật Android từ dev.27?
+### Làm sao cập nhật bản Android?
 
-Lưu mốc rồi thoát game. Giữ ứng dụng cũ trên máy, tải [bản thử dev.28](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.28), mở APK và chọn **Cập nhật**. Nếu máy báo khác chữ ký, dừng cài đặt. Gỡ ứng dụng có thể xóa dữ liệu chơi.
+Lưu mốc rồi thoát game. Giữ ứng dụng cũ trên máy, tải [bản 1.4.0](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.4.0), mở APK và chọn **Cập nhật**. Bản 1.4.0 cài đè được lên các bản dev trước. Nếu máy báo khác chữ ký, dừng cài đặt. Gỡ ứng dụng có thể xóa dữ liệu chơi.
 
-### Tôi đã chơi ở Đảo Dừa. Vì sao sang Đá Lửa lại thấy túi khác?
+### Ván cũ của tôi ở đâu trong bản 1.4.0?
 
-Ba thẻ đầu game giữ hành trình riêng. Thẻ **1** dành cho hành trình chính. Thẻ **2** và **3** cho phép ghé thẳng Vịnh Chuối Cong và Đá Lửa, tự mở lại mốc riêng khi có. Muốn mang theo đồ đã kiếm ở Đảo Dừa, hãy trở lại thẻ **1**, mở **G** và lái bè tới bến cần ghé.
+Chọn **Chơi đơn**. Ba hành trình của bản trước là Đảo Dừa, Vịnh Chuối Cong và Đá Lửa tự hiện trong **Thế giới của bạn**. Mỗi thế giới giữ túi đồ và mốc lưu riêng. Muốn mang theo đồ đã kiếm ở Đảo Dừa, hãy mở thế giới đó, nhấn **G** rồi lái bè tới bến cần ghé.
+
+### Vì sao tôi chưa đến được Đá Lửa?
+
+Trong thế giới Sinh tồn mới, Đá Lửa mở sau khi Bố đổi cá với Serika và ghé đủ ba đảo. Thế giới Sáng tạo và những hành trình từng đến Đá Lửa thì vào được ngay.
 
 ### Làm sao lưu và mở lại đúng mốc?
 
-Rời hoạt động, thu dây câu nếu cần, đóng bảng và bấm **F6**. Đợi thông báo lưu. Game dùng hai mốc luân phiên trong mỗi hành trình. Muốn mở lại, chọn đúng thẻ rồi nhấn **F9**, dùng phím mũi tên chọn mốc và nhấn **F9** lần nữa. Tiến độ chưa lưu sẽ mất khi nạp. Nhấn **Esc** nếu muốn giữ chuyến đang chơi.
+Rời hoạt động, thu dây câu nếu cần, đóng bảng và bấm **F6**. Đợi thông báo lưu. Game dùng hai mốc luân phiên trong mỗi hành trình. Muốn mở lại, chọn đúng thế giới rồi bấm **Chơi tiếp**. Để về mốc khác, nhấn **F9**, dùng phím mũi tên chọn mốc và nhấn **F9** lần nữa. Tiến độ chưa lưu sẽ mất khi nạp. Nhấn **Esc** nếu muốn giữ chuyến đang chơi.
 
 Nếu thấy câu hỏi **Lưu ván mới?**, hãy đọc số mốc được giữ và mốc sẽ bị thay. Chọn **Quay lại** để giữ cả hai mốc hiện có.
 
 ### Tôi nên làm gì trước khi đổi phiên bản?
 
-Thoát game. Nhấn **Windows + R**, nhập `%APPDATA%\A Cooking Dad` và nhấn **Enter**. Sao chép cả thư mục lưu sang một nơi riêng rồi giải nén bản mới vào thư mục chơi mới. Thẻ 1 có thể đọc mốc chính cũ, thẻ 2 có thể đọc mốc Vịnh cũ. Kiểm tra đúng mốc và đồ trong túi trước khi lưu tiếp.
+Thoát game. Nhấn **Windows + R**, nhập `%APPDATA%\A Cooking Dad` và nhấn **Enter**. Sao chép cả thư mục lưu sang một nơi riêng rồi giải nén bản mới vào thư mục chơi mới. Bản 1.4.0 tự nhận các hành trình cũ và gộp xô nước, các loại gỗ vào **Bình nước** và **Gỗ dừa** đúng một lần. Kiểm tra đúng mốc và đồ trong túi trước khi lưu tiếp. Mốc đã lưu bằng 1.4.0 không mở lại được bằng bản cũ.
 
 ### Ván của tôi ở San Hô, Huyền Quang hoặc Đảo Núi. Tôi đi đâu tiếp?
 
@@ -66,7 +70,7 @@ Trỏ vào vùng nước trống, giữ trái đến khi hiện **Thả để n�
 
 ### Tại sao cây chưa đến vụ?
 
-Luống khô sẽ ngừng lớn cho tới khi được tưới. Kiểm tra giếng, nước trong túi và xô đang cầm. Nếu đã chín mà chưa thu được, hãy dọn bớt túi Bố. Đến gần rương hoặc tàu để chuyển đồ.
+Luống khô sẽ ngừng lớn cho tới khi được tưới. Kiểm tra giếng, nước trong **Bình nước**. Nếu đã chín mà chưa thu được, hãy dọn bớt túi Bố. Đến gần rương hoặc tàu để chuyển đồ.
 
 [Tưới và thu hoạch](Farming.md)
 
@@ -86,6 +90,6 @@ Mở **F3** để tìm **Đổi phím**, **Cỡ chữ trong bảng** và các t�
 
 ### Tôi cần ghi lại gì khi gặp lỗi?
 
-Ghi tên phiên bản, thẻ đã chọn, đảo đang đứng và các bước ngay trước khi xảy ra lỗi. Nêu điều bạn chờ đợi và điều thực sự xảy ra. Nếu lỗi liên quan đến mốc lưu, ghi thêm bạn vừa lưu hay nạp mốc. Ảnh chụp thông báo rất hữu ích. Hãy che thông tin cá nhân trước khi chia sẻ và giữ bản sao dữ liệu chơi của mình.
+Ghi tên phiên bản, thế giới đang chơi, đảo đang đứng và các bước ngay trước khi xảy ra lỗi. Nêu điều bạn chờ đợi và điều thực sự xảy ra. Nếu lỗi liên quan đến mốc lưu, ghi thêm bạn vừa lưu hay nạp mốc. Ảnh chụp thông báo rất hữu ích. Hãy che thông tin cá nhân trước khi chia sẻ và giữ bản sao dữ liệu chơi của mình.
 
 [Gửi báo lỗi](https://github.com/usingbot/A-Cooking-Dad/issues/new?template=bug_report.md) · [Góp ý](https://github.com/usingbot/A-Cooking-Dad/issues/new?template=feature_request.md) · [Xem các trao đổi](https://github.com/usingbot/A-Cooking-Dad/issues)

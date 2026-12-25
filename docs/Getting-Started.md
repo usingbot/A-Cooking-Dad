@@ -1,20 +1,22 @@
 # Chuyến biển đầu tiên
 
-[Trang chính](../README.md) · [Tải game cho Windows](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.3.0/A-Cooking-Dad-v1.3.0-Windows-x64.zip) · [Bản thử Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.28) · [Xem video chơi thử](https://usingbot.github.io/A-Cooking-Dad/)
+[Trang chính](../README.md) · [Tải game cho Windows](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.4.0/A-Cooking-Dad-v1.4.0-Windows-x64.zip) · [Tải game cho Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.4.0) · [Xem video chơi thử](https://usingbot.github.io/A-Cooking-Dad/)
 
-Chọn **Đảo Dừa** để bắt đầu từ bãi cát. Chỉ cần làm xong một ly nước dừa là bạn có thể nhận bè riêng. Cứ để dành chuyện câu cá và đổi vé cho lúc muốn thử tàu khách.
+Chọn **Chơi đơn → Tạo thế giới**, đặt tên rồi bấm **Tạo và chơi**. Bố bắt đầu từ bãi cát Đảo Dừa. Chỉ cần làm xong một ly nước dừa là bạn có thể nhận bè riêng. Cứ để dành chuyện câu cá và đổi vé cho lúc muốn thử tàu khách.
 
 ## Mở game trên Windows x64
 
-Nếu có ván cũ, hãy [sao lưu](FAQ.md) trước khi đổi bản. Giải nén toàn bộ tệp ZIP vào một thư mục riêng. Giữ nguyên các tệp trong đó, kể cả `ACD-Metrics.exe` bên cạnh `A Cooking Dad.exe`. Nhấp đúp vào **A Cooking Dad.exe** rồi chọn một thẻ bằng chuột hoặc phím số.
+Nếu có ván cũ, hãy [sao lưu](FAQ.md) trước khi đổi bản. Giải nén toàn bộ tệp ZIP vào một thư mục riêng. Giữ nguyên các tệp trong đó, kể cả `ACD-Metrics.exe` bên cạnh `A Cooking Dad.exe`. Nhấp đúp vào **A Cooking Dad.exe**.
 
-| Thẻ | Điểm xuất phát | Thử làm gì trước? |
-| --- | --- | --- |
-| **1 · Đảo Dừa** | Bãi biển bên bếp nhà | Bổ dừa, gặp Serika rồi tự lái bè. Đây cũng là thẻ để tiếp tục hành trình chính. |
-| **2 · Vịnh Chuối Cong** | Bến Đảo Rừng | Gặp Mít, chạm trái chuối trên cầu và tìm Bếp Lá. |
-| **3 · Đá Lửa** | Bến phía đông, có sẵn bè | Hỏi Mica đường lên hồ dung nham. Tệp `BAN DO.png` trong thư mục chơi đánh dấu chín điểm quanh núi. |
+![Trang Tạo thế giới với hai cách chơi Sinh tồn và Sáng tạo](../media/dev19/tao-the-gioi.webp)
 
-Mỗi thẻ có mốc lưu riêng. Thẻ 2 và 3 tự mở lại mốc của chuyến đó nếu đã có. Muốn đem đồ và bạn thú từ Đảo Dừa tới hai nơi này, hãy đi bằng bè trong thẻ 1.
+| Lựa chọn | Hợp với ai? |
+| --- | --- |
+| **Sinh tồn** | Bạn muốn đi từ trái dừa đầu tiên, tự kiếm đồ và mở dần từng đảo. |
+| **Sáng tạo** | Bạn muốn dựng vườn, dạo đảo tự do. Mọi đảo đều mở. Không đổi lại được thành Sinh tồn. |
+| **Nâng cao** | Bật cheat hoặc chỉnh tốc độ cây trồng từ 50 % đến 300 %. Đổi lại sau trong **Thiết lập**. |
+
+Mỗi thế giới có mốc lưu riêng. Hành trình từ bản trước tự hiện trong **Thế giới của bạn**, chọn **Chơi tiếp** để đi tiếp. Trên Android, các bước giống hệt, chỉ thay phím bằng cần trái và nút vàng.
 
 ## Từ trái dừa đến chiếc bè
 
@@ -30,7 +32,7 @@ Mỗi thẻ có mốc lưu riêng. Thẻ 2 và 3 tự mở lại mốc của chu
 
 ## Trước khi rời game
 
-Kết thúc hoạt động, thu dây câu nếu đang câu, đóng bảng rồi nhấn **F6**. Đợi thông báo lưu. Lần sau, mở đúng thẻ, nhấn **F9**, dùng phím mũi tên chọn mốc rồi nhấn **F9** lần nữa để xác nhận. **Esc** giúp bạn quay lại nếu chưa muốn nạp mốc.
+Kết thúc hoạt động, thu dây câu nếu đang câu, đóng bảng rồi nhấn **F6**. Đợi thông báo lưu. Lần sau, chọn **Chơi đơn** rồi bấm **Chơi tiếp** ở đúng thế giới. Muốn quay về mốc khác, nhấn **F9**, dùng phím mũi tên chọn mốc rồi nhấn **F9** lần nữa để xác nhận. **Esc** giúp bạn quay lại nếu chưa muốn nạp mốc.
 
 ## Chọn việc cho buổi chiều
 

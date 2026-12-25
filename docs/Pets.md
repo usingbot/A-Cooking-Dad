@@ -2,30 +2,36 @@
 
 [Trang chính](../README.md) · [Chọn bến trên hải đồ](Exploration.md) · [Tra phím điều khiển](Controls.md) · [Chuẩn bị đồ ăn](Cooking.md)
 
-Bạn có thể gặp **Cua Dừa** ngay trên đảo nhà. Để dành một trái dừa cho Cua, tới sát bục đàn và nhấn **F7**. Giải thử thách rồi chọn **Mời đi cùng**. Bố có thể rủ tối đa hai bạn đi bộ và cùng lên bè.
+Bạn có thể gặp **Cua Dừa** ngay trên đảo nhà. Tới sát bục đàn và nhấn **F7**. Giúp Cua giữ lâu đài cát rồi chọn **Mời đi cùng**. Bố có thể rủ tối đa hai bạn đi bộ và cùng lên bè.
 
 Nếu **F7** mở sổ, hãy đóng sổ và bước sát bục đàn hơn. Muốn mở sổ ngay cả khi đứng cạnh bục, nhấn **Shift + F7**. Chọn một đảo trong mục **Chưa gặp** để ghim hướng đi trên hải đồ.
 
 ## Tìm bạn và chuẩn bị quà
 
-Mỗi hàng gợi ý một món có thể mang theo. Bạn có thể làm quen trước, cho ăn sau khi kết bạn.
+Từ bản 1.4.0, các bé không nói thẳng món mình muốn. Mỗi bé cho ba gợi ý. Đứng gần, nhấn **F7** để nghe gợi ý đầu, chơi cùng bé hoặc hỏi người trên đảo để có thêm, rồi tự đoán và mang quà tới.
 
-| Bạn | Nơi gặp | Quà gợi ý |
-| --- | --- | --- |
-| Cua Dừa | Đảo Dừa | Dừa |
-| Cú Mơ | Đảo Cà Phê | Xoài |
-| Bê Bơ | Đảo Sữa | Cỏ khô |
-| Rái Nâu | Đảo Cacao | Cơm cuộn rong |
-| Thỏ Vừng | Đảo Cookie | Cà rốt |
-| Gấu Đào | Đảo Hoàng Hôn | Mật ong |
-| Chim Tuyết | Đảo Băng | Cá nướng than |
+| Bạn | Nơi gặp |
+| --- | --- |
+| Cua Dừa | Đảo Dừa |
+| Cú Mơ | Đảo Cà Phê |
+| Bê Bơ | Đảo Sữa |
+| Rái Nâu | Đảo Cacao |
+| Thỏ Vừng | Đảo Cookie |
+| Gấu Đào | Đảo Hoàng Hôn |
+| Chim Tuyết | Đảo Băng |
+
+Đảo Băng còn một người bạn nữa: **bé tuần lộc** ở trại Pinehoof. Nướng ba loại bánh gừng ở Christmas Bakery, đưa tận miệng rồi đặt tên cho bé.
+
+![Đưa bánh gừng cho bé tuần lộc](../media/dev19/tuan-loc.webp)
 
 ## Giúp Cua Dừa giữ thành cát
 
-1. Nhìn từ bờ biển bên trái sang sân có cờ. Chọn vật liệu dưới bàn rồi bấm hoặc kéo qua các ô để đặt. Có thể xóa hoặc đặt đè để sửa.
-2. Chừa đường cho cua qua cổng theo chiều ngang. Tường chặn cả cua lẫn nước. Nếu cần băng qua hào, đặt cầu cho cua.
-3. Kiểm tra phía biển của sân và từng tháp. Khi đề yêu cầu cổng đôi, đặt hai cổng cùng cột và hai tháp ở hai đầu.
-4. Chọn **Thử lối và gọi sóng**. Quan sát đường cua đi và đường nước tràn. Nếu cua đã về đích mà tháp vẫn ngập, xem các ô đỏ và chắn lối nước tới tháp trước khi thử lại.
+![Cua Dừa đi qua cầu nhỏ vào sân lâu đài cát](../media/dev19/lau-dai-cat.webp)
+
+1. Nhìn từ mép sóng bên trái sang sân có cờ. Hai tháp và sân cờ phải khô khi nước lên.
+2. Đặt **Hào** để dẫn nước ra lỗ thoát. Dùng **Tường** chặn nước, **Cổng** và **Cầu** để cua đi qua. Mỗi loại có số lượng giới hạn.
+3. Chọn **Thử lối và gọi sóng** rồi xem đường nước và đường cua đi.
+4. Nếu chưa được, **Hoàn tác** lùi từng bước, **Gợi ý** chỉ ra ô nên đặt, **Làm lại** bắt đầu từ đầu.
 
 ## Gợi ý cho sáu thử thách khác
 

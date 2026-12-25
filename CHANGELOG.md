@@ -2,9 +2,60 @@
 
 [Trang chính](README.md) · [Lần đầu chơi](docs/Getting-Started.md) · [Nhật ký phát triển](devlogs/DevLog-19.md)
 
+## 1.4.0 · Làng tuyết và lò rèn
+
+**25/12/2026** · [Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/tag/v1.4.0) · [Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.4.0) · [Nhật ký 19](devlogs/DevLog-19.md) · [Giữ ván đang chơi](docs/FAQ.md)
+
+![Màn hình đầu giữa rạn san hô](media/dev19/menu.webp)
+
+### Đảo và chuyến đi
+
+- **Màn hình đầu** mới dưới nước, đổi màu theo giờ trên máy. **Thế giới của bạn** thay ba thẻ cũ: đặt tên, chọn Sinh tồn hoặc Sáng tạo, tốc độ cây trồng, cheat.
+- **Đảo Băng thành Frostbell Bay**: quảng trường Bellmarket, Christmas Bakery với 14 loại bánh, trại tuần lộc Pinehoof, hồ băng, cáp treo và đồi trượt tuyết.
+- **Đá Lửa** rộng thêm 31,7 %, có bốn chỗ câu quanh chân núi, 20 loài cá mới và lò rèn nâng sao, khắc phép cho cần. Sổ cá có 148 loài.
+- **Vịnh Chuối Cong** có đồi, đài ngắm và trò Chuyền giỏ về ổ.
+- **Dải gió** nối các đảo. Bóng chuyền đánh theo set.
+
+### Bếp, vườn và bạn thú
+
+- Gỏi cuốn có tôm, kem dừa quay bằng máy, cá phi lê hai phần, hai cách xay cà phê.
+- Đảo Sữa, Cacao, Cookie làm bằng tay từng bước. Đảo Củ Cải thành một khu vườn thống nhất.
+- Một Bình nước 12 phần và một loại Gỗ dừa dùng chung. Đồ cũ trong save được gộp đúng một lần.
+- Bạn thú cho ba gợi ý thay vì nói thẳng món mình thích. Câu đố lâu đài cát của Cua Dừa làm lại.
+- Khay đồ câu nằm dưới màn chơi. Thủy cung cho ăn bằng một lần bấm.
+- Máy ảnh mở được ở mọi đảo, có tạo dáng, tự chụp, sáng tối, mờ nền và hẹn giờ.
+
+### Cân bằng
+
+- Cá hiếm ít hơn trước. Cá Thường chiếm 50 đến 83 % tùy vùng, cá đầu đàn khoảng 1,4 đến 2,1 %. Số liệu lấy từ mô phỏng.
+- Trong thế giới Sinh tồn mới, Đá Lửa mở sau khi đổi cá với Serika và ghé đủ ba đảo. Hành trình từng đến Đá Lửa vẫn vào được.
+
+### Cần biết
+
+- Bản Android ký cùng khóa với dev.28, cài đè được và giữ ván. Đã thử trên máy ảo Android 15, chưa thử trên điện thoại ARM64 thật.
+- Mốc đã lưu bằng 1.4.0 không mở lại được bằng bản cũ.
+- Chơi mạng chưa có trong bản này.
+
+<details>
+<summary>Dung lượng và mã kiểm tra tệp tải về</summary>
+
+**Windows x64 · ZIP** · 114.780.781 byte · [Tải mã SHA-256](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.4.0/A-Cooking-Dad-v1.4.0-Windows-x64.zip.sha256)
+
+`99d78a7bffcee1dabd624896726d1aee686a65b7ed5fa08b061d1f28c153417e`
+
+**Windows x64 · EXE** · 183.569.480 byte
+
+`fc002c4686e2aa6b958e47900270a17c1f6743ecb33238d7cfdede7dee9b8211`
+
+**Android · APK** · versionCode 36 · 129.705.930 byte · [Tải mã SHA-256](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.4.0/SHA256.txt)
+
+`e74f6aa315d492659f9be704417dc2bfb10203a2593585d653d67e466028357a`
+
+</details>
+
 ## Android 1.3.0-dev.28 · Ra khơi bằng hai ngón
 
-[Android dev.28](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.28) · [Hướng dẫn cảm ứng](devlogs/DevLog-19.md) · [SHA-256](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.28/SHA256.txt)
+[Android dev.28](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.3.0-dev.28) · [Hướng dẫn cảm ứng](devlogs/DevLog-19.md#chơi-bằng-cảm-ứng) · [SHA-256](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.3.0-dev.28/SHA256.txt)
 
 - Dùng đồng thời cần hướng và nút hành động khi đi bè, chơi bóng chuyền hoặc chở khay lạnh.
 - Kéo để ngắm câu và đưa cần về tâm để hủy. Nhấn giữ thanh đồ để mở danh sách dụng cụ.

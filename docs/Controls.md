@@ -22,6 +22,10 @@ Các phím dưới đây dùng thiết lập ban đầu. Một số phím đổi
 | **B** | Chọn công trình. Khi đang xem vị trí, **R** xoay, **E** đặt, **Esc** hủy. |
 | **F7** | Đứng gần bục đàn để gặp bạn thú. |
 | **Shift + F7** | Mở sổ bạn thú để xem các bạn đã gặp và chọn đội đi cùng. |
+| **P** | Mở **Máy ảnh** trên mọi đảo và cả lúc ngồi ở bàn. |
+| **V** | Ngắm toàn cảnh đảo. |
+| **T** | Mở khay đồ câu khi đang cầm cần. |
+| **F11** | Bật hoặc tắt toàn màn hình. |
 | **U** | Mở vòng tương tác với bạn thú. Khi có hai bạn, bấm vào chân dung để chọn đúng bạn. |
 
 ## Trong Thủy cung

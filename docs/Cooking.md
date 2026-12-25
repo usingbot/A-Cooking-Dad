@@ -13,7 +13,7 @@ Nhấn **F4** để mở **Sổ công thức**. Chọn một món và xem nguyê
 | Nấu món đảo bằng đồ vừa hái | Để nguyên liệu trong túi Bố. Chọn bếp món đảo ở Đảo Dừa hoặc dựng **Bếp dã ngoại** bằng hai gỗ và một đá qua phím **B**. |
 | Thử đặc sản | Hỏi người ở bến. Một số quầy góp sẵn nguyên liệu hoặc làm được nhiều phần trong một mẻ. |
 
-**Thử gỏi cuốn ở Đảo Củ Cải.** Mang một củ cà rốt đến bến và chọn **Gỏi cuốn miệt vườn**. Chủ vườn đã chuẩn bị bánh tráng, bún, rau thơm và trứng. Làm ướt bánh tráng, đặt nhân, gập hai mép rồi cuốn và chấm. Khi tự làm ở bếp dã ngoại, bạn cần mang gạo, cà rốt, lá thơm và trứng.
+**Thử gỏi cuốn ở Đảo Củ Cải.** Mang một củ cà rốt đến bến và chọn **Gỏi cuốn miệt vườn**. Chủ vườn đã chuẩn bị bánh tráng, bún, rau thơm và tôm. Làm ướt bánh tráng, đặt nhân, gập hai mép rồi cuốn và chấm. Khi tự làm ở bếp dã ngoại, bạn cần mang gạo, cà rốt, lá thơm và tôm.
 
 ## Nướng cá trên than
 
@@ -35,11 +35,17 @@ Thích vị cay ngọt? Chọn **Mật ong và ớt lửa** rồi quét mật sa
 
 ## Món ngọt cho chuyến đi
 
-- **Kem vịt dừa ở Đảo Dừa.** Hứng dừa tại xe, sơ chế, pha rồi rót vào máy. Đợi máy tự quay xong, kéo muỗng để múc đủ ba lần rồi trang trí. Có thể gửi phần kem ở xe và quay lại lấy.
+- **Kem dừa ở Đảo Dừa.** Mang trái dừa đã nhặt tới xe kem, sơ chế, pha rồi rót vào máy. Đợi máy tự quay xong, kéo muỗng để múc đủ ba lần rồi trang trí. Có thể gửi phần kem ở xe và quay lại lấy.
 - **Bánh kếp mật ong ở Đảo Ong Mật.** Chuẩn bị một quả từ vườn. Tung và canh cho từng bánh rơi gần tâm chồng bánh. Sau ba tầng, bạn có thể xếp tiếp. Khi vừa ý, chọn **Dừng và rưới mật**. Dùng **Đỉnh**, **Đế** hoặc thanh kéo bên phải để ngắm tháp bánh.
 - **Sinh tố xoài dừa.** Tại bến Dừa, dùng hai trái dừa và một phần nước để ép hai phần nước cốt. Đem một phần nước cốt cùng hai xoài đến bến Đảo Rừng để làm **Xay đôi xoài chín**.
 
 Nước cốt dừa và chà là nghiền là nguyên liệu cho món khác. Muốn có sữa tươi để đánh bọt cà phê, hãy ghé [đồng cỏ Đảo Sữa](Farming.md).
+
+## Bánh nướng ở Frostbell Bay
+
+![Mẻ croissant vừa vàng vỏ trong lò gạch](../media/dev19/nuong-banh.webp)
+
+Ghé **Christmas Bakery** ở phía đông quảng trường Đảo Băng. Mở sổ bánh, chọn một trong 14 loại rồi làm từng bước: cân bột, nhào, cán, ủ, nướng và trang trí. Lúa mì trồng ở Đảo Củ Cải, xay ngay tại cối đá của tiệm. Bánh xong có thể ăn, cất túi, chụp ảnh hoặc bày lên kệ bán.
 
 ## Một ly ở Quầy Mây
 

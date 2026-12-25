@@ -10,7 +10,7 @@
 
 1. Cất cần câu, tìm một khoảnh đất trống. Nhấn **B**, chọn **Luống đất**, di chuyển hình xem trước đến chỗ hiện **Có thể đặt ở đây**. Nhấn **R** để xoay nếu cần rồi **E** để đặt. Vật liệu chỉ được dùng khi đặt xong.
 2. Đến sát luống, nhấn **E**, chọn quả chuối trong túi Bố để gieo. Mỗi luống cần một phần giống. Tùy cây, bạn có thể gieo bằng hạt, củ hoặc chính quả vừa hái.
-3. **Tưới ngay.** Nếu chưa có nước, dùng xô ở chum phía tây Đảo Dừa hoặc múc tại giếng. Có thể nhận xô ở rương cạnh Serika. Khi dùng nước trong xô, nhớ cầm xô lúc tưới.
+3. **Tưới ngay.** Nếu chưa có nước, đổ đầy **Bình nước** ở chum phía tây Đảo Dừa hoặc tại giếng. Một bình chứa 12 phần, dùng chung cho bếp, vườn và trại.
 4. Quay lại xem độ ẩm và giai đoạn của cây. Nếu thấy **Hái trái chín**, bạn có thể hái trước một phần, để trái xanh chín tiếp. Khi hiện **Đến vụ**, chọn **Thu** để lấy phần còn lại.
 
 ### Cây ngừng lớn giữa chừng

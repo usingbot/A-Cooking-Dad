@@ -11,6 +11,8 @@ Từ Đảo Dừa, bạn có thể ngược lên phía bắc tìm băng tuyết,
 3. Gần bờ, nhấn **S** để phanh. Nhả phím trước khi bè lùi. Nhấn **E** khi hiện lời nhắc cập bờ.
 4. Lên đảo, mở **G → Dạo đảo** để ghim một nơi cần đến. Nhấn **L** để đọc **Chuyện trên đảo** khi muốn tìm việc ở bến.
 
+**Đi nhờ gió.** Những dải nước sáng trên biển là dải gió. Chạy dọc theo để được đẩy nhanh, các dải nối nhau thành đường giữa nhiều đảo.
+
 **Bè riêng hay tàu khách?** Làm xong một món, kể cả nước dừa, rồi gặp Serika ở bến cờ đỏ Đảo Dừa để nhận bè miễn phí. Nếu muốn mở tuyến tàu khách, hãy hỏi Serika về **Đổi cá đầu tiên**. Một con cá thường phù hợp đổi được một vé lễ hội. Làm theo lời nhắn ở từng bến để mở thêm tuyến.
 
 ## Quanh Đảo Dừa
@@ -43,14 +45,16 @@ Mở **Sổ Năm Vị** để xem dấu còn thiếu. Một chuyến đi thuận
 
 ## Từ Đảo Băng đến Đá Lửa
 
+![Toàn cảnh làng Frostbell Bay](../media/islands/bang.webp)
+
 ![Rừng tre Lưu Ly sáng lên khi trời tối](../media/islands/luu-ly.webp)
 
 | Bến | Điểm hẹn |
 | --- | --- |
-| **Đảo Băng** | Gặp An trước khi thử đường trượt. Tìm mâm xôi tuyết để nấu mứt với quả trăng. |
-| **Đảo Rừng** | Gặp Mít ở Vịnh Chuối Cong, qua cầu tới vườn chuối, Sân Khỉ hoặc Bếp Lá. |
+| **Đảo Băng · Frostbell Bay** | Lên quảng trường Bellmarket, nướng bánh ở Christmas Bakery, thăm trại tuần lộc Pinehoof và câu cá ở hồ băng. Gặp An trước khi thử đường trượt. |
+| **Đảo Rừng** | Gặp Mít ở Vịnh Chuối Cong, lên đài ngắm trên đồi, chơi Chuyền giỏ về ổ ở Sân Khỉ hoặc ghé Bếp Lá. |
 | **Đảo Cát** | Ghé hàng chà là gần bến. Mang ba chà là tới cối nghiền ở bến để nhận bốn phần chà là nghiền. |
-| **Đá Lửa · Mount Ember** | Từ bến phía đông, gặp Mica ở lều phía trên. Tìm đường lên hồ dung nham hoặc ghé bếp địa nhiệt gần bến. |
+| **Đá Lửa · Mount Ember** | Từ bến phía đông, gặp Mica ở lều phía trên. Tìm đường lên hồ dung nham, câu ở bốn chỗ quanh chân núi rồi mang tinh thể tới lò rèn ở mũi bắc. Trong thế giới Sinh tồn mới, đảo mở sau khi đổi cá với Serika và ghé đủ ba đảo. |
 | **Suối Mây** | Ngâm chân ở bồn đá để dây câu nguội nhanh hơn. Có thể mang trứng từ Đảo Cookie tới giỏ riêng ở suối. |
 | **Rừng Lưu Ly** | Mang một bông tro và một tre tinh thể đến trạm bện dây cách nhiệt. |
 

@@ -37,45 +37,53 @@ document.addEventListener('keydown',e => {
 });
 document.addEventListener('focusin',e => { if (!e.target.closest('header')) menu(false); });
 const albums = {
+  'Dev 19': [
+    ['dev19/menu','Màn hình đầu ở dưới nước'], ['dev19/quang-truong','Quảng trường Bellmarket'],
+    ['dev19/tiem-banh','Trong Christmas Bakery'], ['dev19/lo-ren','Gõ búa dưới chân Mount Ember'],
+    ['dev19/tuan-loc','Đưa bánh gừng cho tuần lộc'], ['dev19/dai-ngam','Đài ngắm ở Vịnh Chuối Cong'],
+    ['dev19/quang-truong-toi','Làng tuyết lên đèn'], ['dev19/thuy-cung','Bữa sáng trong Thủy cung'],
+    ['dev19/tu-chup','Bố tự chụp trên Đảo Dừa'], ['dev19/len-sao','Cần câu lên ba sao'],
+    ['dev19/nuong-banh','Mẻ croissant vừa vàng vỏ'], ['dev19/so-banh','Sổ bánh của Holly'],
+    ['dev19/chuyen-gio','Chuyền giỏ về ổ'], ['dev19/lau-dai-cat','Mở đường cho Cua Dừa'],
+    ['dev19/tuan-loc-di-cung','Một bé tuần lộc đi theo Bố'], ['dev19/dinh-doi','Chuông trên đỉnh đồi'],
+    ['dev19/ho-bang','Hồ băng phía nam làng'], ['dev19/mui-bac','Lò rèn ở mũi bắc Đá Lửa'],
+    ['dev19/the-gioi','Thế giới của bạn'], ['dev19/tao-the-gioi','Sinh tồn hay Sáng tạo?'],
+    ['dev19/menu-sang','Rạn san hô buổi sáng'], ['dev19/menu-toi','Rạn san hô về đêm']
+  ],
   'Khám phá': [
-    ['islands/dua','Nắng sớm trên Đảo Dừa'], ['screenshots/mit','Gặp Mít ở bến chuối'],
-    ['islands/ca-phe','Đồi cà phê'], ['islands/da-lua','Miệng núi Đá Lửa'],
-    ['screenshots/ban','Ra bến cùng bạn thú'], ['islands/ca-he','Quán cá nóc trên Đảo Cá Hề'],
+    ['islands/dua','Nắng sớm trên Đảo Dừa'], ['islands/bang','Toàn cảnh Frostbell Bay'],
+    ['islands/da-lua','Đá Lửa và vòng đường mới'], ['islands/rung','Vịnh Chuối Cong'],
+    ['islands/ca-phe','Đồi cà phê'], ['islands/bang-dem','Frostbell Bay về đêm'],
     ['islands/hoang-hon','Hoàng hôn trên biển'], ['islands/luu-ly','Bụi tre phát sáng'],
-    ['islands/bang','Hồ băng'], ['screenshots/hien','Giờ nghỉ bên hiên quán'],
+    ['screenshots/hien','Giờ nghỉ bên hiên quán'], ['islands/ca-he','Bến Cá Hề'],
     ['islands/cu-cai','Vườn rau trên Đảo Củ Cải'], ['islands/cacao','Rừng ca cao'],
-    ['islands/ong-mat','Ghé nhà ong'], ['islands/rung','Vịnh Chuối Cong'],
-    ['islands/suoi','Suối Mây'], ['islands/sua','Đàn bò bên đồi cỏ'],
-    ['screenshots/mo','Một người bạn mới'], ['screenshots/vuon','Luống rau sau bếp'],
-    ['islands/dem','Đêm ở Đá Lửa'], ['islands/cookie','Tiệm bánh giữa biển'],
-    ['islands/cua-cuoi','Bến Cua Cười'], ['islands/cat','Bãi cát dưới nắng']
+    ['islands/ong-mat','Ghé nhà ong'], ['islands/suoi','Suối Mây'],
+    ['islands/sua','Đàn bò bên đồi cỏ'], ['islands/cookie','Tiệm bánh giữa biển'],
+    ['islands/cua-cuoi','Bến Cua Cười'], ['islands/cat','Bãi cát dưới nắng'],
+    ['screenshots/mit','Suối nhỏ ở Vịnh Chuối Cong'], ['screenshots/vuon','Vườn thống nhất trên Đảo Củ Cải'],
+    ['dev19/serika','Hỏi chuyện Serika'], ['screenshots/mo','Trò chuyện với Mơ'], ['islands/dem','Đêm ở Đá Lửa']
   ],
   'Vào bếp': [
-    ['cooking/bep','Bếp nhà dưới hàng dừa'], ['cooking/nam','Sơ chế nấm'],
-    ['cooking/goi','Gỏi cuốn miệt vườn'], ['banners/bua-toi','Mang bữa tối ra biển']
+    ['cooking/goi','Gỏi cuốn tôm miệt vườn'], ['dev19/tiem-banh','Trong Christmas Bakery'],
+    ['dev19/nuong-banh','Mẻ croissant vừa vàng vỏ'], ['dev19/cuon-banh-trang','Cuốn cho chắc tay'],
+    ['cooking/bep','Bếp nhà dưới hàng dừa'], ['cooking/nam','Sơ chế nấm'], ['dev19/so-banh','Sổ bánh của Holly']
   ],
   'Câu cá': [
+    ['dev19/lo-ren','Gõ búa dưới chân Mount Ember'], ['dev19/len-sao','Cần câu lên ba sao'],
     ['fishing/bien','Thả câu từ bờ cát'], ['fishing/ho','Câu cá dung nham'],
-    ['screenshots/bien-xanh','Giữa trời và biển']
+    ['dev19/thuy-cung','Bữa sáng trong Thủy cung'], ['screenshots/bien-xanh','Giữa trời và biển']
   ],
   'Android': [
-    ['serika-ultra','Gặp Serika ở Đảo Dừa'], ['coffee-ultra','Chèo bè đến Đảo Cà Phê'],
-    ['kitchen-ultra','Về bếp lúc trưa'], ['graphics6','Chọn độ nét'],
-    ['peel','Gọt theo từng đường dao'], ['cup','Nghiêng tay, rót đầy ly'],
-    ['layout2','Đặt nút vừa tầm tay'], ['boat3','Nhận bè từ Serika'],
-    ['map3','Chọn bến tiếp theo'], ['atsea3','Tự tay lái bè'],
-    ['csave3','Thu hoạch ở Củ Cải'], ['baysaved35','Mít bên cầu gỗ'],
-    ['save35','Bến Đá Lửa'], ['harvest4','Gieo lại một củ'],
-    ['filled4','Xếp đủ bốn lớp nhân'], ['roll4','Cuốn cho chắc tay'], ['launch1','Chọn hành trình']
+    ['dev19/an-menu','Menu thủy cung trên Android'], ['dev19/an-dao','Nút cảm ứng trên Đảo Dừa'],
+    ['dev19/an-hai-do','Chọn bến tiếp theo'], ['dev19/an-the-gioi','Mở lại thế giới cũ']
   ]
 };
 const groups = Object.values(albums);
-const featured = [groups[0][1],groups[1][0],groups[2][1],groups[3][1],groups[0][8],groups[3][5],groups[0][3],groups[0][4]];
-const all = [...new Set([...featured,...groups.flat()])];
+const all = [...new Map(groups.flat().map(item=>[item[0],item])).values()];
 const filters = document.querySelector('.filters');
 const rail = document.querySelector('.rail');
 const dialog = document.querySelector('dialog');
-const asset = item => item[0].includes('/') ? 'media/'+item[0]+'.webp' : 'media/android/'+item[0]+'.png';
+const asset = item => 'media/'+item[0]+'.webp';
 let selected = [], active = 0, lastCard;
 const step = () => rail.children[1].offsetLeft - rail.children[0].offsetLeft;
 const first = () => Math.round(rail.scrollLeft/step());
