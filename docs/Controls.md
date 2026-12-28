@@ -19,7 +19,8 @@ Các phím dưới đây dùng thiết lập ban đầu. Một số phím đổi
 | **F4** | Mở **Sổ công thức**. |
 | **F** | Mở chợ và các lựa chọn ở bến. |
 | **J** | Xem đồ gửi ở nhà. Khi tàu dừng ngoài vùng nước sâu, dùng để thả giỏ biển. |
-| **B** | Chọn công trình. Khi đang xem vị trí, **R** xoay, **E** đặt, **Esc** hủy. |
+| **B** | Chọn công trình. Khi đang xem vị trí, **R** xoay, **E** đặt, **Esc** hủy. Trong nhà của Bố, **B** mở bản vẽ để mua phòng và kê đồ. |
+| **X** | Ở Đảo Ong Mật, đưa phấn về tổ khi bình đã đầy. |
 | **F7** | Đứng gần bục đàn để gặp bạn thú. |
 | **Shift + F7** | Mở sổ bạn thú để xem các bạn đã gặp và chọn đội đi cùng. |
 | **P** | Mở **Máy ảnh** trên mọi đảo và cả lúc ngồi ở bàn. |
@@ -63,14 +64,15 @@ Muốn đi theo hướng trên màn hình, bạn cũng có thể dùng các phí
 | [Câu cá](Fishing.md) | Trỏ xuống nước, giữ trái lấy đà rồi thả. Bấm trái khi phao giật. Giữ để đưa ô xanh sang phải, thả để đưa sang trái. |
 | Túi đồ | Gõ **/** để tìm. Kéo để gộp, giữ **Shift** khi kéo để tách một đơn vị. Nhấp đúp để cầm, bấm phải để xem thêm. |
 | [Ngắm món ăn](Cooking.md) | Kéo để xoay, lăn con lăn để đổi độ phóng đại. |
-| [Vuốt bạn thú](Pets.md) hoặc [chăm bò](Farming.md) | Thả nút chuột rồi rê ngang đầu. Đổi chiều để vuốt thêm một lượt. |
+| [Vuốt bạn thú](Pets.md) | Thả nút chuột rồi rê ngang đầu. Đổi chiều để vuốt thêm một lượt. |
+| [Vuốt bò](Farming.md) và vuốt mèo | Giữ nút chuột rồi rê chậm, đều tay. Thả ra là tạm dừng. |
 
 ## Bảng chọn và mốc lưu
 
 | Phím | Thao tác |
 | --- | --- |
-| **F1** | Tạm dừng, xem hướng dẫn và các lựa chọn của hành trình. |
-| **F3** | Mở **Tùy chỉnh**. Có thể thay cỡ chữ, âm thanh và xem lại hướng dẫn. |
+| **F1** | Tạm dừng, xem hướng dẫn và các lựa chọn của hành trình. Mục **Hồ sơ** đổi tên, dáng, tóc, mũ và trang phục. |
+| **F3** | Mở **Tùy chỉnh**. Có thể thay cỡ chữ, âm thanh, **Sương mù phía xa** và xem lại hướng dẫn. |
 | **↑**, **↓**, **Enter** | Di chuyển trong danh sách và chọn mục. |
 | **Esc** | Đóng bảng đang mở hoặc trở về bước trước. |
 | **F6** | Lưu khi đã rời hoạt động. |

@@ -1,4 +1,4 @@
-# Ra khơi và tìm đường trên 16 bến
+# Ra khơi và tìm đường trên 17 bến
 
 [Trang chính](../README.md) · [Nhận bè đầu tiên](Getting-Started.md) · [Phím lái tàu](Controls.md) · [Câu ngoài khơi](Fishing.md)
 
@@ -21,11 +21,11 @@ Từ Đảo Dừa, bạn có thể ngược lên phía bắc tìm băng tuyết,
 
 | Bến | Một việc đáng thử |
 | --- | --- |
-| **Đảo Dừa** | Tìm thớt cạnh nồi đỏ, hứng dừa ở xe kem hoặc làm quen Cua Dừa gần bục đàn. |
+| **Đảo Dừa** | Tìm thớt cạnh nồi đỏ, cuộn kem ở xe kem, vào nhà của Bố để kê đồ hoặc làm quen Cua Dừa gần bục đàn. |
 | **Đảo Cá Hề** | Đi chếch lên bên phải từ Dừa. Cứu ba chú vịt, tìm rong và vỏ ốc hoặc đem cá tới vỉ than bên vịnh. |
-| **Đảo Củ Cải** | Đi chếch xuống bên phải từ Dừa. Tìm trà, khoai tây và cà rốt. Đứng bên phải kho mái sọc có biển cà rốt, nhấn **E** rồi **Enter** để mở rương. |
+| **Đảo Củ Cải** | Đi chếch xuống bên phải từ Dừa. Vẽ khu vườn của mình ở bảng vườn gần bến, tìm trà, khoai tây và cà rốt. Đứng bên phải kho mái sọc có biển cà rốt, nhấn **E** rồi **Enter** để mở rương. |
 | **Đảo Cua Cười** | Tìm lưới bóng chuyền trên cát. Thử trở ba xiên trên bếp nướng. |
-| **Đảo Ong Mật** | Tìm quả trăng, gặp Cúc ở quầy hoa và thử xếp một chồng bánh kếp. |
+| **Đảo Ong Mật** | Quét phấn cùng đàn ong rồi quay mật, tìm quả trăng, gặp Cúc ở quầy hoa và thử xếp một chồng bánh kếp. |
 
 ## Năm bến của quần đảo Cà Phê
 
@@ -43,6 +43,12 @@ Mở **Sổ Năm Vị** để xem dấu còn thiếu. Một chuyến đi thuận
 
 Đủ năm dấu, hãy ngồi lại bên biển để đổi màu và thả đèn. Dùng **V** đổi góc nhìn và **P** lưu bưu thiếp.
 
+## Đảo Mèo
+
+![Đảo Mèo với ngôi nhà mái đỏ](../media/islands/meo.webp)
+
+Lái bè về phía tây bắc, giữa Đá Lửa và Đảo Băng. Gặp **Cô Đào** ở bến rồi vào nhà chào **Bà Mận**. Nhấn **E** để ngồi xuống ghế cạnh cửa sổ, chọn một trong 12 bé mèo và thử vuốt, cần lông, cho ăn, cỏ mèo hoặc cuộn len. Bé tin Bố thì tự nhảy lên đùi.
+
 ## Từ Đảo Băng đến Đá Lửa
 
 ![Toàn cảnh làng Frostbell Bay](../media/islands/bang.webp)
@@ -51,13 +57,13 @@ Mở **Sổ Năm Vị** để xem dấu còn thiếu. Một chuyến đi thuận
 
 | Bến | Điểm hẹn |
 | --- | --- |
-| **Đảo Băng · Frostbell Bay** | Lên quảng trường Bellmarket, nướng bánh ở Christmas Bakery, thăm trại tuần lộc Pinehoof và câu cá ở hồ băng. Gặp An trước khi thử đường trượt. |
-| **Đảo Rừng** | Gặp Mít ở Vịnh Chuối Cong, lên đài ngắm trên đồi, chơi Chuyền giỏ về ổ ở Sân Khỉ hoặc ghé Bếp Lá. |
-| **Đảo Cát** | Ghé hàng chà là gần bến. Mang ba chà là tới cối nghiền ở bến để nhận bốn phần chà là nghiền. |
+| **Đảo Băng · Frostbell Bay** | Lên quảng trường Bellmarket, nướng bánh ở Christmas Bakery, thăm trại tuần lộc Pinehoof và câu cá ở hồ băng. Đi cáp treo lên đỉnh rồi trượt máng xuống. Chiều tối, dân làng quây quần ăn ở bàn dài. |
+| **Đảo Rừng** | Gặp Mít ở Vịnh Chuối Cong, lên đài ngắm trên đồi, chơi Chuyền giỏ về ổ hoặc thách đấu **King Kiwi** ở Sân Khỉ, ghé Bếp Lá. |
+| **Đảo Cát** | Tìm dấu lạ trên cát rồi đào cổ vật bằng xẻng, cuốc và chổi. Đem tặng bảo tàng, nhờ Nefi chữa hoặc bày trong nhà. Trượt cát từ đỉnh cồn. Mang ba chà là tới cối nghiền ở bến để nhận bốn phần chà là nghiền. |
 | **Đá Lửa · Mount Ember** | Từ bến phía đông, gặp Mica ở lều phía trên. Tìm đường lên hồ dung nham, câu ở bốn chỗ quanh chân núi rồi mang tinh thể tới lò rèn ở mũi bắc. Trong thế giới Sinh tồn mới, đảo mở sau khi đổi cá với Serika và ghé đủ ba đảo. |
-| **Suối Mây** | Ngâm chân ở bồn đá để dây câu nguội nhanh hơn. Có thể mang trứng từ Đảo Cookie tới giỏ riêng ở suối. |
-| **Rừng Lưu Ly** | Mang một bông tro và một tre tinh thể đến trạm bện dây cách nhiệt. |
+| **Suối Mây** | Thay đồ rồi xuống hồ ngâm mình, dây câu cũng nguội nhanh hơn. Có thể mang trứng từ Đảo Cookie tới giỏ riêng ở suối. |
+| **Rừng Lưu Ly** | Mang một bông tro và một tre tinh thể đến khung bện của **Lụa** để bện dây cách nhiệt. Vài cây cần đặc biệt cũng cần dây bện ở đây. |
 
 **Đảo Cát** và **Đảo Cua Cười** là hai bến khác nhau. Nếu đang tìm sân bóng chuyền, hãy chọn bến Cua Cười trên hải đồ.
 
-[Trồng cây hợp từng đảo](Farming.md) · [Thăm bảy bạn thú](Pets.md) · [Món địa phương](Cooking.md) · [Câu hỏi thường gặp](FAQ.md)
+[Trồng cây hợp từng đảo](Farming.md) · [Thăm các bạn thú](Pets.md) · [Món địa phương](Cooking.md) · [Câu hỏi thường gặp](FAQ.md)

@@ -33,13 +33,19 @@ Thích vị cay ngọt? Chọn **Mật ong và ớt lửa** rồi quét mật sa
 
 > Muốn dành con cá đẹp nhất để khoe? Chọn **Giữ lại** trong túi. Khi muốn nấu hoặc giao con đó, chọn **Bỏ giữ**.
 
+## Lỡ tay thì làm lại một bước
+
+Ở mọi bếp, nút **Làm lại bước** đưa Bố về đầu bước đang làm. Các bước đã xong giữ nguyên, nên không phải nấu lại từ đầu.
+
 ## Món ngọt cho chuyến đi
 
-- **Kem dừa ở Đảo Dừa.** Mang trái dừa đã nhặt tới xe kem, sơ chế, pha rồi rót vào máy. Đợi máy tự quay xong, kéo muỗng để múc đủ ba lần rồi trang trí. Có thể gửi phần kem ở xe và quay lại lấy.
+![Ba cuộn kem dừa dâu trong vỏ dừa](../media/dev20/kem-cuon.webp)
+
+- **Kem cuộn ở Đảo Dừa.** Mang trái dừa đã nhặt tới xe kem: bổ dừa, hứng nước, nạo cơm dừa, pha sữa, đổ lên mặt lạnh, băm trái cây, tráng mỏng rồi cuộn. Chỗ nào còn dày thì dàn lại trước khi cuộn. Gắp ba cuộn vào vỏ dừa, rắc dừa nướng hoặc vẽ sốt. Rời xe lúc nào cũng được, mẻ kem vẫn chờ.
 - **Bánh kếp mật ong ở Đảo Ong Mật.** Chuẩn bị một quả từ vườn. Tung và canh cho từng bánh rơi gần tâm chồng bánh. Sau ba tầng, bạn có thể xếp tiếp. Khi vừa ý, chọn **Dừng và rưới mật**. Dùng **Đỉnh**, **Đế** hoặc thanh kéo bên phải để ngắm tháp bánh.
 - **Sinh tố xoài dừa.** Tại bến Dừa, dùng hai trái dừa và một phần nước để ép hai phần nước cốt. Đem một phần nước cốt cùng hai xoài đến bến Đảo Rừng để làm **Xay đôi xoài chín**.
 
-Nước cốt dừa và chà là nghiền là nguyên liệu cho món khác. Muốn có sữa tươi để đánh bọt cà phê, hãy ghé [đồng cỏ Đảo Sữa](Farming.md).
+Nước cốt dừa và chà là nghiền là nguyên liệu cho món khác. Muốn có sữa tươi, bơ, phô mai hoặc sữa chua, hãy ghé [đồng cỏ Đảo Sữa](Farming.md).
 
 ## Bánh nướng ở Frostbell Bay
 

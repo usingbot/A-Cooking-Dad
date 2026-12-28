@@ -1,6 +1,71 @@
 # Những thay đổi trên đảo
 
-[Trang chính](README.md) · [Lần đầu chơi](docs/Getting-Started.md) · [Nhật ký phát triển](devlogs/DevLog-19.md)
+[Trang chính](README.md) · [Lần đầu chơi](docs/Getting-Started.md) · [Nhật ký phát triển](devlogs/DevLog-20.md)
+
+## 1.5.0 · Nhà của Bố và Đảo Mèo
+
+**28/12/2026** · [Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/tag/v1.5.0) · [Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.5.0) · [Nhật ký 20](devlogs/DevLog-20.md) · [Giữ ván đang chơi](docs/FAQ.md)
+
+![Năm phòng trong nhà của Bố](media/dev20/nha-cua-bo.webp)
+
+### Đảo và chuyến đi
+
+- **Nhà của Bố** trên Đảo Dừa mở cửa: mua ô phòng, xây vách, lát sàn, dán giấy tường, đặt và xoay hơn 70 món đồ thuộc ba bộ Gỗ ấm, Retro và Cổ điển. Bếp, bể cá, máy trò chơi BIT và đàn piano dùng được.
+- **Đảo Mèo** là bến thứ 17, nằm giữa Đá Lửa và Đảo Băng. Có 12 bé mèo, năm cách làm quen và chú cua Bit có thể đi cùng Bố.
+- **Đảo Cát** có di tích, ốc đảo, khai quật bằng xẻng, cuốc, chổi, bảo tàng 15 cổ vật, bão cát, bản đồ kho báu và trượt cát.
+- **Đảo Rừng** có trận đấu King Kiwi và chế độ Vô tận.
+- **Suối Mây** rộng thành khu tắm suối. Ghế, võng và ghế dài trên các đảo ngồi hoặc nằm được, có thể ăn uống và chụp ảnh tại chỗ.
+- **Đảo Băng** có bữa tối ở bàn dài, máng trượt và cáp treo làm lại, đèn đường dời khỏi lối đi.
+- **Hải đồ** vẽ lại đường bờ của mọi đảo theo cùng một tỉ lệ, phóng to được. Trang Đường đi trên đảo chỉ từng lối.
+- Bốn người bạn mới: Alva, Lụa, Nefi và Pon. Chủ bến ở Cà Phê, Cookie, Cacao và Băng có tên mới là Ly, My, Nhi và Holly.
+
+### Bếp, vườn và bạn thú
+
+- **Kem cuộn** tám bước thay quầy kem cũ. Mẻ kem đang dở trong ván cũ được chuyển sang.
+- **Làm lại bước** ở mọi bếp, các bước đã xong giữ nguyên. Dụng cụ, món ăn và bàn tay cận cảnh của Bố được dựng lại.
+- **Xưởng sữa** tách riêng cách làm bơ, phô mai, sữa chua và sữa đặc. Mẻ ủ vẫn chạy khi Bố rời đảo.
+- **Đảo Củ Cải** có bản vẽ vườn, nhà kính, vòi tưới, giàn leo. Chỉ trừ xu khi bấm Dựng.
+- **Đảo Ong Mật** có quét phấn cùng đàn ong, quay mật, sáp ong, đồng hoa mới và bạn ong.
+- **Vuốt bò** cần vuốt thật chừng 10 đến 15 giây. Rê chuột mà không giữ thì không tính.
+
+### Câu cá và cân bằng
+
+- **Cá lớn ra chiêu:** quật đuôi, hơi băng, phun lửa. Chiêu nào cũng báo trước. Cá thường giữ cách kéo cũ.
+- **Cá hiếm và cá đầu đàn trồi lên** mặt nước trong lúc giằng co.
+- **Chợ cá của Hải** bán cần, mồi và mua cá, bán xong vẫn ở lại quầy. Có chọn nhiều món để bán một lần.
+- **40 cần câu.** Cần đặc biệt nhận từ người trên các đảo, 11 cây thức tỉnh được. Có cây phải tự bện dây ở Rừng Lưu Ly và rèn lưỡi ở Đá Lửa.
+- Trong trận câu lúc núi phun, trúng đá thì choáng và đứt dây lượt đó, không mất cần hay trang bị.
+
+### Giao diện
+
+- **Hồ sơ của Bố:** tên, dáng, tóc, mũ và trang phục. Bảng tên trên đầu tắt được.
+- **Bảng kéo cá** dời chỗ và đổi cỡ được. Kho đồ chuyển và bán theo nhóm.
+- **Sương mù phía xa** chỉnh từ Tắt đến 150 % trong Tùy chỉnh.
+- Sửa các chỗ bấm E không nhận, ban đêm cỏ và cầu thang còn sáng, bóng cổng băng chập chờn, tiếng máy pha ở Quầy Mây.
+
+### Cần biết
+
+- Ván của 1.4.0 mở được, đã so từng món đồ trong hai ván thử. Mốc đã lưu bằng 1.5.0 không mở lại được bằng bản cũ.
+- Bản Android ký cùng khóa với 1.4.0, cài đè được. Đã thử trên máy ảo Android 15, chưa thử trên điện thoại ARM64 thật.
+- Gói tải nặng hơn 1.4.0 khoảng 90 MiB vì có nhiều mô hình mới.
+- Chơi mạng chưa có trong bản này.
+
+<details>
+<summary>Dung lượng và mã kiểm tra tệp tải về</summary>
+
+**Windows x64 · ZIP** · 208.169.574 byte · [Tải mã SHA-256](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.5.0/A-Cooking-Dad-v1.5.0-Windows-x64.zip.sha256)
+
+`8272f3cb138fa47ac1b696b806fcfb5cbca9230e65f438dc5c5ccf7cf6169758`
+
+**Windows x64 · EXE** · 280.226.680 byte
+
+`ad09e99c22df50e053d753e124c3e1fd4aa68c39a021d41a46db48eee786446c`
+
+**Android · APK** · versionCode 44 · 224.458.975 byte · [Tải mã SHA-256](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.5.0/SHA256.txt)
+
+`fd1a2df91926ebb6e2f94e824c81b4849113cff05be483c4041249f180b0e5b0`
+
+</details>
 
 ## 1.4.0 · Làng tuyết và lò rèn
 

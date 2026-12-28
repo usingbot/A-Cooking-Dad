@@ -6,17 +6,17 @@
 
 ### Tôi mở tệp nào trên Windows?
 
-Chọn [gói game dành cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.4.0/A-Cooking-Dad-v1.4.0-Windows-x64.zip). Giải nén toàn bộ ZIP rồi mở **A Cooking Dad.exe**. Giữ các tệp đi kèm trong cùng thư mục và giữ nguyên tên. Bạn có thể chơi ngay từ thư mục vừa giải nén.
+Chọn [gói game dành cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.5.0/A-Cooking-Dad-v1.5.0-Windows-x64.zip). Giải nén toàn bộ ZIP rồi mở **A Cooking Dad.exe**. Giữ các tệp đi kèm trong cùng thư mục và giữ nguyên tên. Bạn có thể chơi ngay từ thư mục vừa giải nén.
 
 Nếu bạn chạy **ChoiThu.cmd**, game dùng hồ sơ thử trong **HoSoThu** cạnh chương trình. Hãy mở **A Cooking Dad.exe** để xem lại mốc của hồ sơ Windows chính.
 
 ### Làm sao cập nhật bản Android?
 
-Lưu mốc rồi thoát game. Giữ ứng dụng cũ trên máy, tải [bản 1.4.0](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.4.0), mở APK và chọn **Cập nhật**. Bản 1.4.0 cài đè được lên các bản dev trước. Nếu máy báo khác chữ ký, dừng cài đặt. Gỡ ứng dụng có thể xóa dữ liệu chơi.
+Lưu mốc rồi thoát game. Giữ ứng dụng cũ trên máy, tải [bản 1.5.0](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.5.0), mở APK và chọn **Cập nhật**. Bản 1.5.0 cài đè được lên 1.4.0 và các bản dev trước. Nếu máy báo khác chữ ký, dừng cài đặt. Gỡ ứng dụng có thể xóa dữ liệu chơi.
 
-### Ván cũ của tôi ở đâu trong bản 1.4.0?
+### Ván cũ của tôi ở đâu trong bản 1.5.0?
 
-Chọn **Chơi đơn**. Ba hành trình của bản trước là Đảo Dừa, Vịnh Chuối Cong và Đá Lửa tự hiện trong **Thế giới của bạn**. Mỗi thế giới giữ túi đồ và mốc lưu riêng. Muốn mang theo đồ đã kiếm ở Đảo Dừa, hãy mở thế giới đó, nhấn **G** rồi lái bè tới bến cần ghé.
+Chọn **Chơi đơn**. Các thế giới của 1.4.0 vẫn nằm trong danh sách. Nếu bạn đến từ bản cũ hơn, ba hành trình Đảo Dừa, Vịnh Chuối Cong và Đá Lửa cũng tự hiện trong **Thế giới của bạn**. Mỗi thế giới giữ túi đồ và mốc lưu riêng. Muốn mang theo đồ đã kiếm ở Đảo Dừa, hãy mở thế giới đó, nhấn **G** rồi lái bè tới bến cần ghé.
 
 ### Vì sao tôi chưa đến được Đá Lửa?
 
@@ -30,7 +30,7 @@ Nếu thấy câu hỏi **Lưu ván mới?**, hãy đọc số mốc được gi
 
 ### Tôi nên làm gì trước khi đổi phiên bản?
 
-Thoát game. Nhấn **Windows + R**, nhập `%APPDATA%\A Cooking Dad` và nhấn **Enter**. Sao chép cả thư mục lưu sang một nơi riêng rồi giải nén bản mới vào thư mục chơi mới. Bản 1.4.0 tự nhận các hành trình cũ và gộp xô nước, các loại gỗ vào **Bình nước** và **Gỗ dừa** đúng một lần. Kiểm tra đúng mốc và đồ trong túi trước khi lưu tiếp. Mốc đã lưu bằng 1.4.0 không mở lại được bằng bản cũ.
+Thoát game. Nhấn **Windows + R**, nhập `%APPDATA%\A Cooking Dad` và nhấn **Enter**. Sao chép cả thư mục lưu sang một nơi riêng rồi giải nén bản mới vào thư mục chơi mới. Bản 1.5.0 tự nhận các thế giới cũ. Ván từ trước 1.4.0 được gộp xô nước, các loại gỗ vào **Bình nước** và **Gỗ dừa** đúng một lần. Kiểm tra đúng mốc và đồ trong túi trước khi lưu tiếp. Mốc đã lưu bằng 1.5.0 không mở lại được bằng bản cũ.
 
 ### Ván của tôi ở San Hô, Huyền Quang hoặc Đảo Núi. Tôi đi đâu tiếp?
 
@@ -52,7 +52,15 @@ Dùng **V** trở về vị trí **Cầm lái**. Ghim trên hải đồ chỉ h�
 
 ### Tìm rong, vỏ ốc, quả trăng và trà ở đâu?
 
-Ghé **Đảo Cá Hề** tìm rong và vỏ ốc, **Đảo Ong Mật** tìm quả trăng, **Đảo Củ Cải** tìm trà và khoai tây. Lên bờ rồi mở **G → Dạo đảo** để tìm điểm cần đến. Xem [danh sách 16 bến](Exploration.md).
+Ghé **Đảo Cá Hề** tìm rong và vỏ ốc, **Đảo Ong Mật** tìm quả trăng, **Đảo Củ Cải** tìm trà và khoai tây. Lên bờ rồi mở **G → Dạo đảo** để tìm điểm cần đến. Xem [danh sách 17 bến](Exploration.md).
+
+### Làm sao vào nhà của Bố?
+
+Đứng trước hiên nhà mái lá trên Đảo Dừa rồi nhấn **E**. Trong nhà, **B** mở bản vẽ để mua phòng, xây vách và kê đồ. Muốn ra ngoài, đi tới cửa và nhấn **E**.
+
+### Bé mèo không chịu lên đùi?
+
+Ngồi yên trên ghế cạnh cửa sổ và đổi cách chơi. Mỗi bé thích một kiểu, có bé chỉ thân sau vài lần gặp. Nếu bé đang ngủ, hãy đợi bé dậy.
 
 ## Đồ trong túi và các hoạt động
 
@@ -76,13 +84,17 @@ Luống khô sẽ ngừng lớn cho tới khi được tưới. Kiểm tra giế
 
 ### Tôi bấm chuột mà bò hoặc bạn thú không nhận lần vuốt?
 
-Thả nút chuột rồi rê qua đầu và đổi chiều. Một lần bấm nhanh là động tác cù. Với bạn thú, nhấn **U** và chọn **Xoa đầu** trước khi rê. Với bò ở Đảo Sữa, hãy cho ăn cỏ khô trước.
+Thả nút chuột rồi rê qua đầu và đổi chiều. Một lần bấm nhanh là động tác cù. Với bạn thú, nhấn **U** và chọn **Xoa đầu** trước khi rê. Với bò ở Đảo Sữa, hãy cho ăn cỏ khô trước rồi giữ nút chuột và rê đều chừng 10 đến 15 giây. Thả ra chỉ là tạm dừng.
 
 [Cách làm quen với bảy bạn thú](Pets.md)
 
 ## Tùy chỉnh và báo lỗi
 
 ![Bố ngồi ngắm biển từ quán cà phê](../media/screenshots/bien-xanh.webp)
+
+### Cảnh xa bị mờ. Tắt được không?
+
+Nhấn **F3**, trên Android mở **Tạm dừng → Tùy chỉnh**, rồi kéo thanh **Sương mù phía xa** về **Tắt**. Thanh này chỉnh được tới 150 %.
 
 ### Tôi muốn đổi phím, tăng cỡ chữ hoặc xem hiệu năng
 

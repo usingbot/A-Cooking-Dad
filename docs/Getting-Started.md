@@ -1,6 +1,6 @@
 # Chuyến biển đầu tiên
 
-[Trang chính](../README.md) · [Tải game cho Windows](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.4.0/A-Cooking-Dad-v1.4.0-Windows-x64.zip) · [Tải game cho Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.4.0) · [Xem video chơi thử](https://usingbot.github.io/A-Cooking-Dad/)
+[Trang chính](../README.md) · [Tải game cho Windows](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.5.0/A-Cooking-Dad-v1.5.0-Windows-x64.zip) · [Tải game cho Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.5.0) · [Xem video chơi thử](https://usingbot.github.io/A-Cooking-Dad/)
 
 Chọn **Chơi đơn → Tạo thế giới**, đặt tên rồi bấm **Tạo và chơi**. Bố bắt đầu từ bãi cát Đảo Dừa. Chỉ cần làm xong một ly nước dừa là bạn có thể nhận bè riêng. Cứ để dành chuyện câu cá và đổi vé cho lúc muốn thử tàu khách.
 
@@ -8,7 +8,7 @@ Chọn **Chơi đơn → Tạo thế giới**, đặt tên rồi bấm **Tạo v
 
 Nếu có ván cũ, hãy [sao lưu](FAQ.md) trước khi đổi bản. Giải nén toàn bộ tệp ZIP vào một thư mục riêng. Giữ nguyên các tệp trong đó, kể cả `ACD-Metrics.exe` bên cạnh `A Cooking Dad.exe`. Nhấp đúp vào **A Cooking Dad.exe**.
 
-![Trang Tạo thế giới với hai cách chơi Sinh tồn và Sáng tạo](../media/dev19/tao-the-gioi.webp)
+![Trang Tạo thế giới với hai cách chơi Sinh tồn và Sáng tạo](../media/dev20/tao-the-gioi.webp)
 
 | Lựa chọn | Hợp với ai? |
 | --- | --- |
@@ -39,4 +39,5 @@ Kết thúc hoạt động, thu dây câu nếu đang câu, đóng bảng rồi 
 - [Ra khơi và tìm bến](Exploration.md) hoặc [thử câu cá](Fishing.md).
 - [Trồng luống đầu tiên](Farming.md) và [mang rau về bếp](Cooking.md).
 - [Kết bạn với Cua Dừa](Pets.md) ngay tại đảo nhà.
+- Vào **nhà của Bố** trên Đảo Dừa, nhấn **B** và kê món đồ đầu tiên. [Xem các bến khác có gì mới](../devlogs/DevLog-20.md).
 - [Tra phím điều khiển](Controls.md) · [Xử lý khi gặp vướng mắc](FAQ.md).

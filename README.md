@@ -1,47 +1,47 @@
-<p align="center"><img src="media/dev19/menu.webp" width="100%" alt="Màn hình đầu của A Cooking Dad nằm giữa rạn san hô, đàn cá bơi quanh bảng gỗ"></p>
+<p align="center"><img src="media/dev20/meo-tren-dui.webp" width="100%" alt="Bố ngồi ghế cạnh cửa sổ, một bé mèo tam thể ngủ trên đùi"></p>
 
 <h1 align="center"><img src="media/banners/kettle.png" width="42" alt="Nồi súp của Bố"> A Cooking Dad 3D</h1>
 <p align="center"><strong>Sáng ra khơi, chiều về nhóm bếp.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.4.0/A-Cooking-Dad-v1.4.0-Windows-x64.zip"><strong>⬇ Tải Windows 1.4.0 · ZIP x64 · 109,5 MiB</strong></a> ·
-  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.4.0/A-Cooking-Dad-3D-v1.4.0-arm64-v8a-x86_64.apk"><strong>⬇ Tải Android 1.4.0 · APK 64 bit · 123,7 MiB</strong></a>
+  <a href="https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.5.0/A-Cooking-Dad-v1.5.0-Windows-x64.zip"><strong>⬇ Tải Windows 1.5.0 · ZIP x64 · 198,5 MiB</strong></a> ·
+  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.5.0/A-Cooking-Dad-3D-v1.5.0-arm64-v8a-x86_64.apk"><strong>⬇ Tải Android 1.5.0 · APK 64 bit · 214,1 MiB</strong></a>
 </p>
 <p align="center">
   <a href="https://usingbot.github.io/A-Cooking-Dad/"><strong>Trang tải Windows và Android</strong></a> ·
-  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.4.0">Ghi chú bản Android</a> ·
+  <a href="https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.5.0">Ghi chú bản Android</a> ·
   <a href="https://usingbot.github.io/A-Cooking-Dad/#gameplay"><strong>▶ Xem gameplay</strong></a> ·
   <a href="docs/Getting-Started.md">Cách chơi</a> ·
   <a href="https://github.com/usingbot/A-Cooking-Dad/releases/latest">Bản mới nhất</a>
 </p>
 
-## Mới trong 1.4.0 · Làng tuyết và lò rèn
+## Mới trong 1.5.0 · Nhà của Bố và Đảo Mèo
 
-**25/12/2026 · Windows và Android cùng một nội dung**
+**28/12/2026 · Windows và Android cùng một nội dung**
 
 <p align="center">
-  <img src="media/islands/bang.webp" width="49%" alt="Toàn cảnh làng tuyết Frostbell Bay">
-  <img src="media/dev19/lo-ren.webp" width="49%" alt="Bố gõ búa lên cần câu trên đe"><br>
-  <img src="media/dev19/tiem-banh.webp" width="49%" alt="Bố trong tiệm bánh Giáng sinh">
-  <img src="media/dev19/tu-chup.webp" width="49%" alt="Bố cười khi tự chụp trên Đảo Dừa">
+  <img src="media/dev20/nha-cua-bo.webp" width="49%" alt="Năm phòng trong nhà của Bố nhìn từ trên xuống">
+  <img src="media/dev20/dao-meo.webp" width="49%" alt="Ngôi nhà mái đỏ trên Đảo Mèo"><br>
+  <img src="media/dev20/king-kiwi.webp" width="49%" alt="King Kiwi đu trên cành, hai tay cầm kiwi">
+  <img src="media/dev20/kem-cuon.webp" width="49%" alt="Ba cuộn kem dừa dâu trong vỏ dừa">
 </p>
 
-- **Màn hình đầu** nằm giữa rạn san hô. Mỗi thế giới có tên, mốc lưu và cách chơi riêng: Sinh tồn hoặc Sáng tạo.
-- **Frostbell Bay** thay Đảo Băng cũ: 14 loại bánh, bé tuần lộc đi theo Bố, hồ băng và đồi trượt tuyết.
-- **Mount Ember** rộng thêm, có 20 loài cá mới và lò rèn để nâng sao cho cần câu.
-- **Máy ảnh** mở được ở mọi đảo, kể cả lúc ngồi uống cà phê.
+- **Nhà của Bố** trên Đảo Dừa: mua phòng, dựng vách, lát sàn, dán giấy tường và kê hơn 70 món đồ. Có máy trò chơi và đàn piano dùng được.
+- **Đảo Mèo** có 12 bé, mỗi bé một tính. Ngồi xuống ghế cạnh cửa sổ rồi vuốt, cho ăn hoặc chơi cùng.
+- **Việc mới trên đảo cũ:** đào cổ vật ở Đảo Cát, tự vẽ vườn ở Đảo Củ Cải, dẫn đàn ong ở Đảo Ong Mật.
+- **King Kiwi** thách đấu ở Sân Khỉ. **Cá lớn** biết ra chiêu và trồi lên mặt nước khi bị kéo.
 
-[Đọc nhật ký 19](devlogs/DevLog-19.md) · [Mọi thay đổi](CHANGELOG.md) · [Cách giữ ván cũ](docs/FAQ.md)
+[Đọc nhật ký 20](devlogs/DevLog-20.md) · [Mọi thay đổi](CHANGELOG.md) · [Cách giữ ván cũ](docs/FAQ.md)
 
 ## Một trái dừa, một chiếc bè
 
 Trên bãi cát Đảo Dừa có một trái dừa vừa rụng. Nhặt lên, mang về thớt, tự tay bổ rồi nghiêng quả rót đầy ly. Xong món đầu tiên, bạn đã có thể ra bến cờ đỏ nhận bè từ Serika.
 
-**Tối nay Bố nấu gì?** Ghé Củ Cải hái cà rốt làm gỏi cuốn, buông cần ở bờ biển hay mang cần lên tận miệng núi lửa? Hải đồ mở ra **16 bến**, mỗi nơi lại có một món đáng thử.
+**Tối nay Bố nấu gì?** Ghé Củ Cải hái cà rốt làm gỏi cuốn, buông cần ở bờ biển hay mang cần lên tận miệng núi lửa? Hải đồ mở ra **17 bến**, mỗi nơi lại có một món đáng thử.
 
 <p align="center">
-  <a href="https://usingbot.github.io/A-Cooking-Dad/#gameplay"><img src="media/dev19/quang-truong.webp" width="100%" alt="Bố đi qua quảng trường Bellmarket phủ tuyết"></a><br>
-  <a href="https://usingbot.github.io/A-Cooking-Dad/"><strong>▶ Xem video chơi thử</strong></a> ·
+  <a href="https://usingbot.github.io/A-Cooking-Dad/#gameplay"><img src="media/dev20/menu.webp" width="100%" alt="Màn hình đầu của game nằm giữa rạn san hô"></a><br>
+  <a href="https://usingbot.github.io/A-Cooking-Dad/"><strong>▶ Xem video chơi thử</strong></a> (quay ở bản 1.4.0) ·
   <a href="https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.0.0/gameplay.mp4">Video của bản 1.0.0</a>
 </p>
 
@@ -52,7 +52,7 @@ Trên bãi cát Đảo Dừa có một trái dừa vừa rụng. Nhặt lên, ma
 | Sáng sớm | [Tưới luống chuối](docs/Farming.md) rồi rủ [Cua Dừa](docs/Pets.md) lên bè. |
 | Buổi trưa | [Tự lái sang Đảo Cà Phê](docs/Exploration.md), pha một ly Espresso và ngồi nghe sóng ngoài hiên. |
 | Xế chiều | [Buông cần từ boong tàu](docs/Fishing.md). Giữ lại con cá đẹp nhất để khoe. |
-| Tối đến | [Chiên cá](docs/Cooking.md), canh màu từng mặt rồi bưng ra bàn. |
+| Tối đến | [Chiên cá](docs/Cooking.md), canh màu từng mặt rồi bưng ra bàn. Xong thì về nhà bật đèn, đàn một bài. |
 
 ## Album chuyến đi
 
@@ -82,6 +82,10 @@ Trên bãi cát Đảo Dừa có một trái dừa vừa rụng. Nhặt lên, ma
 
 ![Toàn cảnh Đá Lửa với lò rèn ở mũi bắc](media/islands/da-lua.webp)
 
+**Đi về phía tây bắc** để tới **Đảo Mèo**. Bà Mận giữ nhà, còn 12 bé mèo giữ mọi chiếc ghế êm.
+
+![Đảo Mèo nhìn từ biển](media/islands/meo.webp)
+
 **Đi về phía đông** để gặp những người làm cà phê, chăm bò và chế biến ca cao. Ghé Đảo Cookie mua trứng trước khi vượt biển về phía tây. Ở **Suối Mây**, bạn có thể luộc trứng ngay bên bồn ngâm chân.
 
 <p align="center">
@@ -89,7 +93,7 @@ Trên bãi cát Đảo Dừa có một trái dừa vừa rụng. Nhặt lên, ma
   <img src="media/islands/suoi.webp" width="49%" alt="Bồn ngâm chân ở Suối Mây">
 </p>
 
-[Chọn tuyến đường qua 16 bến](docs/Exploration.md) · [Tra phím lái tàu](docs/Controls.md)
+[Chọn tuyến đường qua 17 bến](docs/Exploration.md) · [Tra phím lái tàu](docs/Controls.md)
 
 ## Từ thớt gỗ đến đĩa ăn
 
@@ -102,7 +106,9 @@ Trên bãi cát Đảo Dừa có một trái dừa vừa rụng. Nhặt lên, ma
   <img src="media/cooking/goi.webp" width="49%" alt="Đĩa gỏi cuốn miệt vườn đã bày xong">
 </p>
 
-**Món tráng miệng** hôm nay là tháp bánh kếp ở Ong Mật. Canh cho từng chiếc rơi đúng tâm. Xếp thêm một tầng nữa hay rưới mật luôn?
+**Trời nóng?** Đến xe kem Đảo Dừa, bổ một trái, tráng mỏng lớp kem trên mặt lạnh rồi cuộn từng thanh vào vỏ dừa.
+
+**Món tráng miệng** ở Ong Mật là tháp bánh kếp. Canh cho từng chiếc rơi đúng tâm. Xếp thêm một tầng nữa hay rưới mật luôn?
 
 [Mở sổ tay nấu ăn và pha cà phê](docs/Cooking.md)
 
@@ -121,7 +127,7 @@ Trên vành **Mount Ember**, dây câu nóng lên khi giằng co. Nhả một nh
 
 ## Để dành một trái cho ngày mai
 
-Chừa một quả chuối để trồng cạnh nhà. Trong lúc chờ cây lớn, thử ghé bục đàn và giúp Cua Dừa giữ thành cát. Mỗi người bạn có một thử thách riêng và ba gợi ý về món quà mình thích. Bố có thể rủ hai bạn đi cùng, cả trên đảo lẫn trên bè.
+Chừa một quả chuối để trồng cạnh nhà. Muốn cả một khu vườn, hãy tới bảng vườn trên Đảo Củ Cải và vẽ trước lên giấy. Trong lúc chờ cây lớn, thử ghé bục đàn và giúp Cua Dừa giữ thành cát. Mỗi người bạn có một thử thách riêng và ba gợi ý về món quà mình thích. Bố có thể rủ hai bạn đi cùng, cả trên đảo lẫn trên bè.
 
 <p align="center">
   <img src="media/screenshots/vuon.webp" width="49%" alt="Bố bên luống rau trên Đảo Củ Cải">
@@ -134,11 +140,11 @@ Chừa một quả chuối để trồng cạnh nhà. Trong lúc chờ cây lớ
 
 ### Windows
 
-1. **[Tải game cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.4.0/A-Cooking-Dad-v1.4.0-Windows-x64.zip)**. Nếu đã có ván cũ, hãy [sao lưu trước khi đổi bản](docs/FAQ.md).
+1. **[Tải game cho Windows x64](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.5.0/A-Cooking-Dad-v1.5.0-Windows-x64.zip)**. Nếu đã có ván cũ, hãy [sao lưu trước khi đổi bản](docs/FAQ.md).
 2. Giải nén **toàn bộ ZIP** vào thư mục mới. Giữ các tệp đi kèm cạnh game.
 3. Mở **A Cooking Dad.exe** rồi chọn **Chơi đơn → Tạo thế giới**. Ván cũ tự hiện trong danh sách.
 
-Tệp [EXE đơn lẻ](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.4.0/A-Cooking-Dad-v1.4.0-Windows-x64.exe) chạy được một mình. Bản ZIP có thêm hướng dẫn, bản đồ và bảng hiệu năng.
+Tệp [EXE đơn lẻ](https://github.com/usingbot/A-Cooking-Dad/releases/download/v1.5.0/A-Cooking-Dad-v1.5.0-Windows-x64.exe) chạy được một mình. Bản ZIP có thêm hướng dẫn, bản đồ và bảng hiệu năng.
 
 **WASD** để đi, **E** để tương tác, **I** mở túi, **G** mở hải đồ, **P** mở Máy ảnh. Rời hoạt động rồi nhấn **F6** để lưu. Lần sau chọn **Chơi tiếp** ở đúng thế giới.
 
@@ -146,9 +152,9 @@ Tệp [EXE đơn lẻ](https://github.com/usingbot/A-Cooking-Dad/releases/downlo
 
 ### Android
 
-[Tải APK 1.4.0](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.4.0/A-Cooking-Dad-3D-v1.4.0-arm64-v8a-x86_64.apk) cho Android 7 trở lên, ARM64 hoặc x86_64 có OpenGL ES 3. Nếu đã chơi bản dev, lưu trong game, giữ ứng dụng và mở APK mới để cập nhật. Dừng cài đặt nếu máy báo khác chữ ký.
+[Tải APK 1.5.0](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/download/v1.5.0/A-Cooking-Dad-3D-v1.5.0-arm64-v8a-x86_64.apk) cho Android 7 trở lên, ARM64 hoặc x86_64 có OpenGL ES 3. Nếu đã chơi bản trước, lưu trong game, giữ ứng dụng và mở APK mới để cập nhật. Dừng cài đặt nếu máy báo khác chữ ký.
 
-Chơi ngang màn hình. Dùng cần trái để đi, chạm nút vàng để tương tác và lái bè bằng cụm mũi tên. Lần đầu vào đảo có thể mất vài phút. Khi cài mới, game chọn **Cân bằng** trên điện thoại và **Hiệu năng** trên máy ảo. Đổi mức trong **Tạm dừng → Đồ họa**. Nhóm chưa có dịp đo trên điện thoại ARM64 thật. Xem [ghi chú bản Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.4.0).
+Chơi ngang màn hình. Dùng cần trái để đi, chạm nút vàng để tương tác và lái bè bằng cụm mũi tên. Lần đầu vào đảo có thể mất vài phút. Khi cài mới, game chọn **Cân bằng** trên điện thoại và **Hiệu năng** trên máy ảo. Đổi mức trong **Tạm dừng → Đồ họa**. Nhóm chưa có dịp đo trên điện thoại ARM64 thật. Xem [ghi chú bản Android](https://github.com/usingbot/A-Cooking-Dad-Andr/releases/tag/v1.5.0).
 
 ## Cấu hình Windows
 
@@ -158,7 +164,7 @@ Game dùng **Windows 64 bit**, bàn phím và chuột. Nhóm chưa xác định 
 
 ![Đảo Đá Lửa về đêm](media/islands/dem.webp)
 
-**[19 · Làng tuyết và lò rèn](devlogs/DevLog-19.md)** · [18 · Bữa cơm trước chuyến biển](devlogs/DevLog-18.md) · [Lịch sử cập nhật](CHANGELOG.md)
+**[20 · Nhà của Bố và Đảo Mèo](devlogs/DevLog-20.md)** · [19 · Làng tuyết và lò rèn](devlogs/DevLog-19.md) · [18 · Bữa cơm trước chuyến biển](devlogs/DevLog-18.md) · [Lịch sử cập nhật](CHANGELOG.md)
 
 | Chặng | Nhật ký |
 |---|---|

@@ -2,7 +2,7 @@
 
 [Trang chính](../README.md) · [Bản đồ các bến](Exploration.md) · [Đem cá về bếp](Cooking.md) · [Bảng phím](Controls.md)
 
-Ở Đảo Dừa, tìm **rương cạnh Serika** tại bến cờ đỏ phía đông. Nếu chưa có cần, chọn nhận dụng cụ miễn phí. Nhấn **R** để cầm hoặc cất cần. Ở chuyến ghé **Đá Lửa**, ô **1** cũng có sẵn cần trong thiết lập ban đầu.
+Ở Đảo Dừa, tìm **rương cạnh Serika** tại bến cờ đỏ phía đông. Nếu chưa có cần, chọn nhận dụng cụ miễn phí. **Chợ cá của Hải** trên cùng đảo bán sáu cần cơ bản, mồi và mua cá, bán xong Bố vẫn ở lại quầy. Nhấn **R** để cầm hoặc cất cần. Ở chuyến ghé **Đá Lửa**, ô **1** cũng có sẵn cần trong thiết lập ban đầu.
 
 ## Quăng câu lần đầu
 
@@ -16,6 +16,24 @@
 Nếu dấu cá lượn gần mép, nhả hoặc thu một nhịp ngắn để ô xanh không tì mãi vào cuối thanh. Khi hiện **Sắp bứt tốc**, nhìn mũi tên để chuẩn bị đổi hướng.
 
 **Muốn câu ngoài khơi?** Thả phím lái và đợi tàu chậm lại. Dùng **V** chuyển tới **Trên boong**, rồi **R** cầm cần. Cất cần và đổi về **Cầm lái** khi muốn đi tiếp.
+
+## Khi cá lớn ra chiêu
+
+![Cá đầu đàn trồi lên cạnh bến](../media/dev20/ca-troi-len.webp)
+
+Cá thường kéo như cũ. Cá lớn có chiêu riêng và luôn báo trước bằng một vòng tròn khép lại.
+
+| Chiêu | Chuyện gì xảy ra | Làm gì |
+| --- | --- | --- |
+| **Quật đuôi** | Thanh kéo bị đẩy lệch | Đưa ô xanh ngược chiều mũi tên |
+| **Hơi băng** | Thanh kéo chậm lại | Nhả tay đúng lúc vòng khép |
+| **Phun lửa** | Dây nóng lên nhanh | Nhả tay đúng lúc vòng khép |
+
+Cá hiếm và cá đầu đàn trồi lên mặt nước khi đang giằng co, nên bạn biết con cá to cỡ nào trước khi bắt được. Bảng kéo cá che mất phao? Kéo nó sang chỗ khác trong **Cài đặt → Điều khiển → Bố trí bảng câu**.
+
+## Bốn mươi cần câu
+
+Phần lớn cần không bán bằng xu. Người trên các đảo sẽ trao cần khi Bố giúp việc cho họ. Mười một cây **thức tỉnh** được sau khi làm xong yêu cầu riêng. Có cây phải tự làm từng phần: dây bện ở khung của **Lụa** trong **Rừng Lưu Ly**, lưỡi rèn ở lò của **Mica** trên **Đá Lửa**.
 
 ## Khi cá đã lên bờ
 
@@ -46,10 +64,10 @@ Trên Windows, nhấn **F** để mở Chợ nổi. Trên Android, chạm **… 
 Tự lái bè về phía tây từ Đảo Dừa. Từ bến Đá Lửa, gặp Mica ở lều phía trên. Đi qua quầy Hồng tới thang đá, băng qua cầu trên thác dung nham rồi rẽ lên vành hồ. Có thể ghim từng điểm qua **G → Dạo đảo**.
 
 - **Nhiệt dây.** Khi vòng nhiệt đỏ, thả chuột một nhịp để dây nguội rồi tiếp tục kéo. Ghé **Suối Mây** ngâm chân để dây nguội nhanh hơn.
-- **Phun trào.** Bước khỏi vùng đá sắp rơi, chờ đá chạm đất rồi ném đón đầu xoáy vàng. Chuẩn bị cho ba nhịp kéo liên tiếp. Nếu lỡ một đợt, bạn có thể thử ở vòng sau.
+- **Phun trào.** Bước khỏi vòng sáng báo chỗ đá sắp rơi, vì trúng đá thì Bố choáng và đứt dây lượt đó. Chờ đá chạm đất rồi ném đón đầu xoáy vàng. Chuẩn bị cho ba nhịp kéo liên tiếp. Nếu lỡ một đợt, bạn có thể thử ở vòng sau.
 - **Khi hồ nguội.** Tìm opal và thử câu sau mưa tro. Một vòng kéo dài 144 giây chơi.
 - **Mồi sen.** Gặp Mica và nhấn **E** lần thứ hai để mở xưởng. Một sen, một gỗ hắc diện và một opal đổi được ba lượt mồi. Với mỗi lượt câu thường trên hồ, mồi giúp chọn con hiếm hơn trong hai con.
-- **Dây cách nhiệt.** Mang một bông tro và một tre tinh thể tới trạm ở **Rừng Lưu Ly** để bện dây.
+- **Dây cách nhiệt.** Mang một bông tro và một tre tinh thể tới khung bện ở **Rừng Lưu Ly** để bện dây.
 
 ## Lò rèn dưới chân núi
 

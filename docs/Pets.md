@@ -8,7 +8,7 @@ Nếu **F7** mở sổ, hãy đóng sổ và bước sát bục đàn hơn. Mu�
 
 ## Tìm bạn và chuẩn bị quà
 
-Từ bản 1.4.0, các bé không nói thẳng món mình muốn. Mỗi bé cho ba gợi ý. Đứng gần, nhấn **F7** để nghe gợi ý đầu, chơi cùng bé hoặc hỏi người trên đảo để có thêm, rồi tự đoán và mang quà tới.
+Các bé không nói thẳng món mình muốn. Mỗi bé cho ba gợi ý. Đứng gần, nhấn **F7** để nghe gợi ý đầu, chơi cùng bé hoặc hỏi người trên đảo để có thêm, rồi tự đoán và mang quà tới.
 
 | Bạn | Nơi gặp |
 | --- | --- |
@@ -23,6 +23,12 @@ Từ bản 1.4.0, các bé không nói thẳng món mình muốn. Mỗi bé cho 
 Đảo Băng còn một người bạn nữa: **bé tuần lộc** ở trại Pinehoof. Nướng ba loại bánh gừng ở Christmas Bakery, đưa tận miệng rồi đặt tên cho bé.
 
 ![Đưa bánh gừng cho bé tuần lộc](../media/dev19/tuan-loc.webp)
+
+## Mèo và chú cua Bit
+
+![Bé mèo tam thể ngủ trên đùi Bố](../media/dev20/meo-tren-dui.webp)
+
+Trên **Đảo Mèo** có 12 bé. Ngồi ghế cạnh cửa sổ rồi chọn một bé để vuốt, chơi cần lông, cho ăn, đưa cỏ mèo hoặc lăn cuộn len. Bé nào tin Bố thì tự nhảy lên đùi. Riêng **Bit**, chú cua đen vuông vức, sẽ đi cùng Bố sau khi xong việc chú nhờ.
 
 ## Giúp Cua Dừa giữ thành cát
 
